@@ -1,4 +1,4 @@
-"""Train the tiny ZOKA language-model prototype."""
+"""Train the tiny Mostafa AI language-model prototype."""
 import argparse
 import json
 from pathlib import Path
@@ -34,7 +34,7 @@ def main():
     parser.add_argument("--batch-size", type=int, default=16)
     parser.add_argument("--lr", type=float, default=3e-4)
     parser.add_argument("--eval-every", type=int, default=100)
-    parser.add_argument("--out", default="checkpoints/zoka-tiny.pt")
+    parser.add_argument("--out", default="checkpoints/mostafa-ai-tiny.pt")
     parser.add_argument("--seed", type=int, default=42)
     args = parser.parse_args()
 
@@ -57,7 +57,7 @@ def main():
         )
 
     device = "cuda" if torch.cuda.is_available() else "cpu"
-    print(f"Device: {device} | tokens: {len(tokens)} | train: {len(train_tokens)} | val: {len(val_tokens)}")
+    print(f"Mostafa AI | device: {device} | tokens: {len(tokens)} | train: {len(train_tokens)} | val: {len(val_tokens)}")
     model = ZokaGPT(config).to(device)
     optimizer = torch.optim.AdamW(model.parameters(), lr=args.lr)
 
