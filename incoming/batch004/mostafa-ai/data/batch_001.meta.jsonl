@@ -1,0 +1,29 @@
+{"line": 1, "topic": "study-skills", "lang": "ar-eg", "tags": ["advice"], "source": "original, authored for this project"}
+{"line": 2, "topic": "technology", "lang": "ar-eg", "tags": ["explain-simple", "analogy"], "source": "original, authored for this project"}
+{"line": 3, "topic": "technology", "lang": "ar-eg", "tags": ["compare"], "source": "original, authored for this project"}
+{"line": 4, "topic": "programming-learning", "lang": "ar-eg", "tags": ["multi-turn", "follow-up", "advice"], "source": "original, authored for this project"}
+{"line": 5, "topic": "honesty-unknown", "lang": "ar-eg", "tags": ["idk", "real-time"], "source": "original, authored for this project"}
+{"line": 6, "topic": "honesty-unknown", "lang": "ar-msa", "tags": ["idk", "private-info"], "source": "original, authored for this project"}
+{"line": 7, "topic": "honesty-unknown", "lang": "ar-msa", "tags": ["idk", "future"], "source": "original, authored for this project"}
+{"line": 8, "topic": "math-algebra", "lang": "ar-msa", "tags": ["step-by-step"], "source": "original, authored for this project"}
+{"line": 9, "topic": "math-word-problem", "lang": "ar-msa", "tags": ["step-by-step"], "source": "original, authored for this project"}
+{"line": 10, "topic": "logic-patterns", "lang": "ar-msa", "tags": ["step-by-step", "reasoning"], "source": "original, authored for this project"}
+{"line": 11, "topic": "logic-reasoning", "lang": "ar-msa", "tags": ["reasoning"], "source": "original, authored for this project"}
+{"line": 12, "topic": "programming-debug", "lang": "ar-eg", "tags": ["debug", "python", "code"], "source": "original, authored for this project"}
+{"line": 13, "topic": "programming-debug", "lang": "ar-eg", "tags": ["debug", "javascript", "code"], "source": "original, authored for this project"}
+{"line": 14, "topic": "programming-debug", "lang": "en", "tags": ["debug", "python", "code"], "source": "original, authored for this project"}
+{"line": 15, "topic": "geography", "lang": "ar-msa", "tags": ["fact"], "source": "original, authored for this project"}
+{"line": 16, "topic": "history", "lang": "ar-msa", "tags": ["fact", "uncertainty"], "source": "original, authored for this project"}
+{"line": 17, "topic": "technology", "lang": "ar-msa", "tags": ["compare", "analysis"], "source": "original, authored for this project"}
+{"line": 18, "topic": "programming-concepts", "lang": "en", "tags": ["multi-turn", "follow-up", "code"], "source": "original, authored for this project"}
+{"line": 19, "topic": "health-misinformation", "lang": "en", "tags": ["fact-check"], "source": "original, authored for this project"}
+{"line": 20, "topic": "honesty-unknown", "lang": "en", "tags": ["idk", "private-info"], "source": "original, authored for this project"}
+{"line": 21, "topic": "languages-other", "lang": "es", "tags": ["translation", "other-language"], "source": "original, authored for this project"}
+{"line": 22, "topic": "languages-other", "lang": "fr", "tags": ["fact", "other-language"], "source": "original, authored for this project"}
+{"line": 23, "topic": "technology", "lang": "ar-eg", "tags": ["explain-simple", "advice"], "source": "original, authored for this project"}
+{"line": 24, "topic": "science-physics", "lang": "ar-eg", "tags": ["explain-simple"], "source": "original, authored for this project"}
+{"line": 25, "topic": "language-learning", "lang": "ar-msa", "tags": ["multi-turn", "follow-up", "advice", "long"], "source": "original, authored for this project"}
+{"line": 26, "topic": "science-astronomy", "lang": "ar-eg", "tags": ["correction", "false-premise"], "source": "original, authored for this project"}
+{"line": 27, "topic": "language-culture", "lang": "ar-eg", "tags": ["compare", "explain-simple"], "source": "original, authored for this project"}
+{"line": 28, "topic": "translation", "lang": "ar-eg", "tags": ["translation", "dialect"], "source": "original, authored for this project"}
+{"line": 29, "topic": "honesty-unknown", "lang": "ar-msa", "tags": ["idk", "no-fabrication", "health-misinformation"], "source": "original, authored for this project"}

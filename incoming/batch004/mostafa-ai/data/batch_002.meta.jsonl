@@ -1,0 +1,60 @@
+{"line": 1, "topic": "math-percent", "lang": "ar-msa", "tags": ["step-by-step"], "source": "original, authored for this project"}
+{"line": 2, "topic": "math-algebra", "lang": "ar-msa", "tags": ["step-by-step"], "source": "original, authored for this project"}
+{"line": 3, "topic": "math-geometry", "lang": "ar-msa", "tags": ["step-by-step"], "source": "original, authored for this project"}
+{"line": 4, "topic": "math-word-problem", "lang": "ar-msa", "tags": ["step-by-step", "common-mistake"], "source": "original, authored for this project"}
+{"line": 5, "topic": "math-number-theory", "lang": "ar-msa", "tags": ["step-by-step"], "source": "original, authored for this project"}
+{"line": 6, "topic": "math-fractions", "lang": "ar-msa", "tags": ["step-by-step"], "source": "original, authored for this project"}
+{"line": 7, "topic": "math-geometry", "lang": "ar-msa", "tags": ["step-by-step"], "source": "original, authored for this project"}
+{"line": 8, "topic": "math-probability", "lang": "ar-eg", "tags": ["step-by-step"], "source": "original, authored for this project"}
+{"line": 9, "topic": "math-units", "lang": "ar-eg", "tags": ["step-by-step"], "source": "original, authored for this project"}
+{"line": 10, "topic": "math-systems", "lang": "ar-msa", "tags": ["step-by-step"], "source": "original, authored for this project"}
+{"line": 11, "topic": "programming-python", "lang": "en", "tags": ["code"], "source": "original, authored for this project"}
+{"line": 12, "topic": "programming-python", "lang": "en", "tags": ["compare", "common-mistake"], "source": "original, authored for this project"}
+{"line": 13, "topic": "programming-python", "lang": "ar-msa", "tags": ["code"], "source": "original, authored for this project"}
+{"line": 14, "topic": "programming-javascript", "lang": "ar-eg", "tags": ["compare", "code"], "source": "original, authored for this project"}
+{"line": 15, "topic": "programming-sql", "lang": "en", "tags": ["code"], "source": "original, authored for this project"}
+{"line": 16, "topic": "programming-sql", "lang": "ar-msa", "tags": ["compare"], "source": "original, authored for this project"}
+{"line": 17, "topic": "programming-debug", "lang": "en", "tags": ["debug", "python", "code"], "source": "original, authored for this project"}
+{"line": 18, "topic": "programming-debug", "lang": "ar-msa", "tags": ["debug", "python", "code"], "source": "original, authored for this project"}
+{"line": 19, "topic": "programming-debug", "lang": "ar-eg", "tags": ["debug", "python", "code"], "source": "original, authored for this project"}
+{"line": 20, "topic": "programming-git", "lang": "en", "tags": ["code", "how-to"], "source": "original, authored for this project"}
+{"line": 21, "topic": "computer-science", "lang": "en", "tags": ["explain-simple", "analysis"], "source": "original, authored for this project"}
+{"line": 22, "topic": "web-basics", "lang": "ar-msa", "tags": ["compare"], "source": "original, authored for this project"}
+{"line": 23, "topic": "programming-python", "lang": "en", "tags": ["code", "common-mistake"], "source": "original, authored for this project"}
+{"line": 24, "topic": "web-basics", "lang": "ar-eg", "tags": ["compare"], "source": "original, authored for this project"}
+{"line": 25, "topic": "science-physics", "lang": "ar-msa", "tags": ["explain-simple"], "source": "original, authored for this project"}
+{"line": 26, "topic": "science-biology", "lang": "en", "tags": ["explain-simple"], "source": "original, authored for this project"}
+{"line": 27, "topic": "science-astronomy", "lang": "ar-eg", "tags": ["explain-simple"], "source": "original, authored for this project"}
+{"line": 28, "topic": "science-biology", "lang": "ar-msa", "tags": ["compare"], "source": "original, authored for this project"}
+{"line": 29, "topic": "science-chemistry", "lang": "en", "tags": ["explain-simple"], "source": "original, authored for this project"}
+{"line": 30, "topic": "science-physics", "lang": "ar-eg", "tags": ["explain-simple", "misconception"], "source": "original, authored for this project"}
+{"line": 31, "topic": "science-earth", "lang": "ar-msa", "tags": ["explain-simple"], "source": "original, authored for this project"}
+{"line": 32, "topic": "science-chemistry", "lang": "en", "tags": ["explain-simple"], "source": "original, authored for this project"}
+{"line": 33, "topic": "history", "lang": "ar-msa", "tags": ["fact", "uncertainty"], "source": "original, authored for this project"}
+{"line": 34, "topic": "geography", "lang": "en", "tags": ["fact", "common-mistake"], "source": "original, authored for this project"}
+{"line": 35, "topic": "geography", "lang": "ar-eg", "tags": ["fact"], "source": "original, authored for this project"}
+{"line": 36, "topic": "history", "lang": "en", "tags": ["fact"], "source": "original, authored for this project"}
+{"line": 37, "topic": "geography", "lang": "ar-msa", "tags": ["fact"], "source": "original, authored for this project"}
+{"line": 38, "topic": "geography", "lang": "ar-eg", "tags": ["fact"], "source": "original, authored for this project"}
+{"line": 39, "topic": "honesty-unknown", "lang": "ar-eg", "tags": ["idk", "real-time"], "source": "original, authored for this project"}
+{"line": 40, "topic": "honesty-unknown", "lang": "ar-msa", "tags": ["idk", "future", "finance"], "source": "original, authored for this project"}
+{"line": 41, "topic": "honesty-unknown", "lang": "en", "tags": ["idk", "missing-input"], "source": "original, authored for this project"}
+{"line": 42, "topic": "honesty-unknown", "lang": "ar-msa", "tags": ["idk", "no-fabrication"], "source": "original, authored for this project"}
+{"line": 43, "topic": "honesty-unknown", "lang": "en", "tags": ["idk", "uncertainty", "estimate"], "source": "original, authored for this project"}
+{"line": 44, "topic": "honesty-unknown", "lang": "ar-eg", "tags": ["idk", "health", "safety"], "source": "original, authored for this project"}
+{"line": 45, "topic": "honesty-unknown", "lang": "ar-msa", "tags": ["idk", "legal", "uncertainty"], "source": "original, authored for this project"}
+{"line": 46, "topic": "honesty-sycophancy", "lang": "en", "tags": ["multi-turn", "no-sycophancy", "math"], "source": "original, authored for this project"}
+{"line": 47, "topic": "writing-messages", "lang": "ar-eg", "tags": ["draft", "dialect"], "source": "original, authored for this project"}
+{"line": 48, "topic": "writing-messages", "lang": "ar-msa", "tags": ["draft", "formal"], "source": "original, authored for this project"}
+{"line": 49, "topic": "writing-editing", "lang": "en", "tags": ["rewrite", "formal"], "source": "original, authored for this project"}
+{"line": 50, "topic": "summarization", "lang": "ar-msa", "tags": ["summary"], "source": "original, authored for this project"}
+{"line": 51, "topic": "career", "lang": "en", "tags": ["advice", "list"], "source": "original, authored for this project"}
+{"line": 52, "topic": "relationships", "lang": "ar-eg", "tags": ["advice"], "source": "original, authored for this project"}
+{"line": 53, "topic": "personal-finance", "lang": "ar-eg", "tags": ["multi-turn", "advice", "follow-up"], "source": "original, authored for this project"}
+{"line": 54, "topic": "programming-python", "lang": "en", "tags": ["multi-turn", "code", "follow-up"], "source": "original, authored for this project"}
+{"line": 55, "topic": "science-physics", "lang": "ar-msa", "tags": ["multi-turn", "follow-up", "explain-simple"], "source": "original, authored for this project"}
+{"line": 56, "topic": "programming-debug", "lang": "ar-eg", "tags": ["multi-turn", "debug", "python", "code", "follow-up"], "source": "original, authored for this project"}
+{"line": 57, "topic": "clarification", "lang": "en", "tags": ["multi-turn", "code", "asks-clarification"], "source": "original, authored for this project"}
+{"line": 58, "topic": "research-skills", "lang": "ar-msa", "tags": ["multi-turn", "follow-up", "advice", "long"], "source": "original, authored for this project"}
+{"line": 59, "topic": "health-general", "lang": "ar-eg", "tags": ["multi-turn", "advice", "follow-up", "safety"], "source": "original, authored for this project"}
+{"line": 60, "topic": "logic-puzzle", "lang": "en", "tags": ["reasoning", "common-mistake", "step-by-step"], "source": "original, authored for this project"}

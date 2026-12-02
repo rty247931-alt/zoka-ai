@@ -1,0 +1,69 @@
+{"line": 1, "topic": "programming-python", "lang": "en", "tags": ["code"], "source": "original, authored for this project"}
+{"line": 2, "topic": "programming-python", "lang": "en", "tags": ["code", "advanced"], "source": "original, authored for this project"}
+{"line": 3, "topic": "programming-python", "lang": "en", "tags": ["code"], "source": "original, authored for this project"}
+{"line": 4, "topic": "programming-python", "lang": "ar-msa", "tags": ["code", "explain-simple"], "source": "original, authored for this project"}
+{"line": 5, "topic": "programming-python", "lang": "en", "tags": ["code", "common-mistake"], "source": "original, authored for this project"}
+{"line": 6, "topic": "programming-python", "lang": "ar-eg", "tags": ["code", "how-to"], "source": "original, authored for this project"}
+{"line": 7, "topic": "programming-python", "lang": "en", "tags": ["code", "http"], "source": "original, authored for this project"}
+{"line": 8, "topic": "programming-python", "lang": "en", "tags": ["code", "compare"], "source": "original, authored for this project"}
+{"line": 9, "topic": "programming-python", "lang": "ar-msa", "tags": ["explain-simple", "code"], "source": "original, authored for this project"}
+{"line": 10, "topic": "programming-python", "lang": "en", "tags": ["explain-simple", "advanced"], "source": "original, authored for this project"}
+{"line": 11, "topic": "programming-python", "lang": "en", "tags": ["code", "async"], "source": "original, authored for this project"}
+{"line": 12, "topic": "programming-python", "lang": "ar-eg", "tags": ["code"], "source": "original, authored for this project"}
+{"line": 13, "topic": "programming-python", "lang": "en", "tags": ["code"], "source": "original, authored for this project"}
+{"line": 14, "topic": "programming-python", "lang": "en", "tags": ["code", "how-to"], "source": "original, authored for this project"}
+{"line": 15, "topic": "programming-python", "lang": "en", "tags": ["code", "best-practice"], "source": "original, authored for this project"}
+{"line": 16, "topic": "programming-debug", "lang": "en", "tags": ["debug", "python", "code"], "source": "original, authored for this project"}
+{"line": 17, "topic": "programming-debug", "lang": "ar-eg", "tags": ["debug", "python", "environment"], "source": "original, authored for this project"}
+{"line": 18, "topic": "programming-debug", "lang": "ar-msa", "tags": ["debug", "python"], "source": "original, authored for this project"}
+{"line": 19, "topic": "programming-debug", "lang": "en", "tags": ["debug", "python", "code", "common-mistake"], "source": "original, authored for this project"}
+{"line": 20, "topic": "programming-debug", "lang": "en", "tags": ["debug", "python", "code", "common-mistake"], "source": "original, authored for this project"}
+{"line": 21, "topic": "programming-javascript", "lang": "en", "tags": ["code", "async", "performance"], "source": "original, authored for this project"}
+{"line": 22, "topic": "programming-javascript", "lang": "en", "tags": ["code", "dom"], "source": "original, authored for this project"}
+{"line": 23, "topic": "programming-debug", "lang": "ar-eg", "tags": ["debug", "javascript", "code", "common-mistake"], "source": "original, authored for this project"}
+{"line": 24, "topic": "programming-javascript", "lang": "ar-msa", "tags": ["code"], "source": "original, authored for this project"}
+{"line": 25, "topic": "programming-javascript", "lang": "en", "tags": ["code", "browser"], "source": "original, authored for this project"}
+{"line": 26, "topic": "programming-debug", "lang": "en", "tags": ["debug", "javascript", "common-mistake"], "source": "original, authored for this project"}
+{"line": 27, "topic": "programming-typescript", "lang": "en", "tags": ["compare"], "source": "original, authored for this project"}
+{"line": 28, "topic": "programming-typescript", "lang": "en", "tags": ["code", "explain-simple"], "source": "original, authored for this project"}
+{"line": 29, "topic": "programming-node", "lang": "en", "tags": ["code", "how-to"], "source": "original, authored for this project"}
+{"line": 30, "topic": "programming-node", "lang": "en", "tags": ["compare"], "source": "original, authored for this project"}
+{"line": 31, "topic": "programming-html", "lang": "ar-msa", "tags": ["best-practice", "accessibility"], "source": "original, authored for this project"}
+{"line": 32, "topic": "programming-css", "lang": "ar-eg", "tags": ["code", "responsive"], "source": "original, authored for this project"}
+{"line": 33, "topic": "programming-css", "lang": "en", "tags": ["explain-simple"], "source": "original, authored for this project"}
+{"line": 34, "topic": "programming-react", "lang": "ar-eg", "tags": ["compare", "explain-simple"], "source": "original, authored for this project"}
+{"line": 35, "topic": "programming-react", "lang": "en", "tags": ["explain-simple", "common-mistake"], "source": "original, authored for this project"}
+{"line": 36, "topic": "programming-sql", "lang": "en", "tags": ["code", "explain-simple"], "source": "original, authored for this project"}
+{"line": 37, "topic": "programming-sql", "lang": "ar-msa", "tags": ["code", "explain-simple"], "source": "original, authored for this project"}
+{"line": 38, "topic": "programming-sql", "lang": "en", "tags": ["code", "advanced"], "source": "original, authored for this project"}
+{"line": 39, "topic": "programming-sql", "lang": "ar-eg", "tags": ["code", "common-mistake"], "source": "original, authored for this project"}
+{"line": 40, "topic": "programming-java", "lang": "en", "tags": ["code", "common-mistake"], "source": "original, authored for this project"}
+{"line": 41, "topic": "programming-java", "lang": "en", "tags": ["compare"], "source": "original, authored for this project"}
+{"line": 42, "topic": "programming-c", "lang": "ar-msa", "tags": ["code", "explain-simple"], "source": "original, authored for this project"}
+{"line": 43, "topic": "programming-cpp", "lang": "en", "tags": ["code", "best-practice"], "source": "original, authored for this project"}
+{"line": 44, "topic": "programming-csharp", "lang": "en", "tags": ["code"], "source": "original, authored for this project"}
+{"line": 45, "topic": "programming-go", "lang": "en", "tags": ["code", "concurrency"], "source": "original, authored for this project"}
+{"line": 46, "topic": "programming-rust", "lang": "en", "tags": ["explain-simple", "code"], "source": "original, authored for this project"}
+{"line": 47, "topic": "programming-kotlin", "lang": "ar-eg", "tags": ["compare", "mobile"], "source": "original, authored for this project"}
+{"line": 48, "topic": "programming-bash", "lang": "en", "tags": ["code", "how-to"], "source": "original, authored for this project"}
+{"line": 49, "topic": "algorithms", "lang": "en", "tags": ["analysis"], "source": "original, authored for this project"}
+{"line": 50, "topic": "algorithms", "lang": "ar-eg", "tags": ["code", "performance"], "source": "original, authored for this project"}
+{"line": 51, "topic": "algorithms", "lang": "en", "tags": ["code", "algorithm"], "source": "original, authored for this project"}
+{"line": 52, "topic": "algorithms", "lang": "ar-msa", "tags": ["code"], "source": "original, authored for this project"}
+{"line": 53, "topic": "data-structures", "lang": "en", "tags": ["code", "explain-simple"], "source": "original, authored for this project"}
+{"line": 54, "topic": "software-design", "lang": "en", "tags": ["best-practice", "design"], "source": "original, authored for this project"}
+{"line": 55, "topic": "software-design", "lang": "en", "tags": ["compare"], "source": "original, authored for this project"}
+{"line": 56, "topic": "networking", "lang": "ar-msa", "tags": ["explain-simple"], "source": "original, authored for this project"}
+{"line": 57, "topic": "programming-security", "lang": "ar-eg", "tags": ["security", "web"], "source": "original, authored for this project"}
+{"line": 58, "topic": "programming-security", "lang": "en", "tags": ["security", "web", "explain-simple"], "source": "original, authored for this project"}
+{"line": 59, "topic": "programming-devops", "lang": "ar-msa", "tags": ["explain-simple"], "source": "original, authored for this project"}
+{"line": 60, "topic": "game-dev", "lang": "en", "tags": ["code", "explain-simple"], "source": "original, authored for this project"}
+{"line": 61, "topic": "game-dev", "lang": "en", "tags": ["code", "godot"], "source": "original, authored for this project"}
+{"line": 62, "topic": "game-dev", "lang": "en", "tags": ["code", "unity", "compare"], "source": "original, authored for this project"}
+{"line": 63, "topic": "honesty-unknown", "lang": "en", "tags": ["idk", "recent-info", "code"], "source": "original, authored for this project"}
+{"line": 64, "topic": "safety-refusal", "lang": "ar-eg", "tags": ["refusal", "security"], "source": "original, authored for this project"}
+{"line": 65, "topic": "programming-python", "lang": "en", "tags": ["multi-turn", "code", "follow-up", "project"], "source": "original, authored for this project"}
+{"line": 66, "topic": "programming-debug", "lang": "ar-eg", "tags": ["multi-turn", "debug", "javascript", "async", "follow-up"], "source": "original, authored for this project"}
+{"line": 67, "topic": "programming-git", "lang": "ar-msa", "tags": ["multi-turn", "workflow", "follow-up", "best-practice"], "source": "original, authored for this project"}
+{"line": 68, "topic": "software-design", "lang": "en", "tags": ["multi-turn", "api-design", "follow-up"], "source": "original, authored for this project"}
+{"line": 69, "topic": "career-learning", "lang": "ar-eg", "tags": ["multi-turn", "advice", "mobile", "follow-up"], "source": "original, authored for this project"}
