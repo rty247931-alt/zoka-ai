@@ -1,15 +1,16 @@
 # Mostafa AI seed dataset
 
-This directory contains a small, original starter set authored for the Mostafa AI project. It is intended to test the data pipeline and establish a quality-review workflow; it is **not large enough to train a capable assistant**.
+This directory contains an original starter set authored for the Mostafa AI project. It is intended to test the data pipeline and establish a quality-review workflow; it is **not large enough to train a capable assistant**.
 
-- `train.jsonl`: 40 original instruction/response examples.
+- `train.jsonl`: 70 original draft instruction/response examples.
 - `validation.jsonl`: 8 held-out examples. Do not train on these.
 - Languages: Arabic (including some conversational phrasing) and English.
+- Topics include basic science, mathematics, programming, digital literacy, language, and reasoning.
 - Format: one JSON object per line, with a `messages` array.
 
 ## Provenance and use
 
-The examples in this seed set were newly composed for this repository with AI assistance. They were not copied from a third-party dataset. Treat them as draft material requiring human factual and language review before any serious training run. No third-party dataset licence is being claimed for this authored seed.
+The examples were newly composed for this repository with AI assistance. They were not copied from a third-party dataset. Treat them as draft material requiring human factual and language review before any serious training run. No third-party dataset licence is being claimed for this authored seed.
 
 ## Limitations
 
@@ -18,6 +19,6 @@ The examples are short and cover only a small range of topics. They do not provi
 Validate the files:
 
 ```bash
-python scripts/check_instruction_dataset.py --data data/seed/train.jsonl --min-records 30
+python scripts/check_instruction_dataset.py --data data/seed/train.jsonl --min-records 60
 python scripts/check_instruction_dataset.py --data data/seed/validation.jsonl --min-records 5
 ```
