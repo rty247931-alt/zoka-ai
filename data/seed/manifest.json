@@ -1,8 +1,8 @@
 {
   "dataset_name": "Mostafa AI Seed Instructions",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "created": "2026-12-02",
-  "provenance": "Original examples composed for this repository with AI assistance; not copied from third-party datasets.",
+  "provenance": "Original examples composed for this repository with AI assistance; not copied from third-party datasets. The expanded set contains 70 draft training records.",
   "format": "JSONL chat messages",
   "languages": [
     "ar",
@@ -11,7 +11,7 @@
   "splits": {
     "train": {
       "path": "data/seed/train.jsonl",
-      "records": 40
+      "records": 70
     },
     "validation": {
       "path": "data/seed/validation.jsonl",
@@ -21,9 +21,10 @@
   "review_status": "draft_needs_human_review",
   "third_party_sources": [],
   "limitations": [
-    "Too small for meaningful general-purpose fine-tuning",
+    "Still too small for meaningful general-purpose fine-tuning",
     "Requires human factual and language review",
-    "Not a substitute for a large, licensed, diverse dataset"
+    "Not a substitute for a large, licensed, diverse dataset",
+    "AI-authored examples may contain mistakes or simplistic coverage"
   ],
   "validation_command": "python scripts/check_instruction_dataset.py --data data/seed/train.jsonl"
 }
