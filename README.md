@@ -1,6 +1,6 @@
-# ZOKA AI
+# Mostafa AI
 
-ZOKA AI is an independent, experimental language-model project focused on Arabic and English text. It uses its own small decoder-only Transformer implementation and does not call an external AI API.
+Mostafa AI is an independent, experimental language-model project focused on Arabic and English text. It uses its own small decoder-only Transformer implementation and does not call an external AI API.
 
 ## Current status
 
@@ -8,7 +8,7 @@ The repository contains a tiny byte-level language-model prototype. It is a soft
 
 ## Project structure
 
-- `zoka/model.py`: causal decoder-only Transformer.
+- `zoka/model.py`: causal decoder-only Transformer implementation (internal package name retained for compatibility).
 - `zoka/tokenizer.py`: UTF-8 byte tokenizer (256 token IDs).
 - `train.py`: next-byte training with train/validation loss reporting.
 - `chat.py`: terminal generation from a saved checkpoint.
@@ -17,7 +17,7 @@ The repository contains a tiny byte-level language-model prototype. It is a soft
 
 ## Run
 
-Install PyTorch in a Python environment:
+Install PyTorch:
 
 ```bash
 pip install -r requirements.txt
@@ -35,7 +35,7 @@ Chat with the resulting checkpoint:
 python chat.py
 ```
 
-The current sample dataset may be too short for the configured train/validation split and block size. If training stops with a dataset-length error, that is intentional: add a much larger, clean, legally usable text corpus before training. Do not use private customer data or copyrighted material without permission.
+The current sample dataset is too small for meaningful training and may fail the configured train/validation length check. Add a much larger, clean, legally usable text corpus before training. Do not use private customer data or copyrighted material without permission.
 
 ## Compute
 
