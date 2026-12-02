@@ -40,6 +40,7 @@ def main():
     parser.add_argument("--max-samples", type=int, default=0)
     parser.add_argument("--max-length", type=int, default=None)
     parser.add_argument("--no-4bit", action="store_true")
+    parser.add_argument("--resume-from-checkpoint", default=None, help="Optional Trainer checkpoint directory to resume from.")
     args = parser.parse_args()
     config = json.loads(Path(args.config).read_text(encoding="utf-8"))
     model_name = args.model or config["base_model"]
@@ -127,6 +128,8 @@ def main():
         "seed": int(training.get("seed", 42)),
     }
     training_args_parameters = inspect.signature(TrainingArguments.__init__).parameters
+    if "save_strategy" in training_args_parameters:
+        training_args_kwargs["save_strategy"] = str(training.get("save_strategy", "steps"))
     if "warmup_ratio" in training_args_parameters:
         training_args_kwargs["warmup_ratio"] = warmup_ratio
     elif "warmup_steps" in training_args_parameters:
@@ -141,7 +144,7 @@ def main():
         model=model, args=train_args, train_dataset=tokenized,
         data_collator=DataCollatorForLanguageModeling(tokenizer=tokenizer, mlm=False),
     )
-    trainer.train()
+    trainer.train(resume_from_checkpoint=args.resume_from_checkpoint)
     output.mkdir(parents=True, exist_ok=True)
     model.save_pretrained(output)
     processor.save_pretrained(output)
