@@ -1,4 +1,4 @@
-"""Chat with a trained ZOKA checkpoint from the terminal."""
+"""Chat with a trained Mostafa AI checkpoint from the terminal."""
 import argparse
 import torch
 
@@ -8,7 +8,7 @@ from zoka.tokenizer import ByteTokenizer
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--checkpoint", default="checkpoints/zoka-tiny.pt")
+    parser.add_argument("--checkpoint", default="checkpoints/mostafa-ai-tiny.pt")
     parser.add_argument("--max-new-tokens", type=int, default=160)
     parser.add_argument("--temperature", type=float, default=0.8)
     args = parser.parse_args()
@@ -20,7 +20,7 @@ def main():
     model.eval()
     tokenizer = ByteTokenizer()
 
-    print("ZOKA AI prototype — type /exit to quit.")
+    print("Mostafa AI prototype — type /exit to quit.")
     while True:
         prompt = input("\nYou: ").strip()
         if prompt.lower() in {"/exit", "/quit"}:
@@ -29,7 +29,7 @@ def main():
             continue
         ids = torch.tensor([tokenizer.encode(prompt)], dtype=torch.long, device=device)
         output = model.generate(ids, args.max_new_tokens, args.temperature)[0].tolist()
-        print("ZOKA:", tokenizer.decode(output[len(ids[0]):]))
+        print("Mostafa AI:", tokenizer.decode(output[len(ids[0]):]))
 
 
 if __name__ == "__main__":
