@@ -1,17 +1,19 @@
 {
   "dataset_name": "Mostafa AI Seed Instructions",
-  "version": "0.5.0",
+  "version": "0.6.0",
   "created": "2026-12-02",
-  "provenance": "Original examples composed for this repository with AI assistance; not copied from third-party datasets. Version 0.5.0 adds 200 programming-focused draft records to the previous 300 training records.",
+  "provenance": "Original examples composed for this repository with AI assistance; not copied from third-party datasets. Version 0.6.0 adds 208 draft records from the reviewed Batch004 package (four source batches). The package labels examples as original/authored; source provenance has not been independently audited.",
   "format": "JSONL chat messages",
   "languages": [
     "ar",
-    "en"
+    "en",
+    "es",
+    "fr"
   ],
   "splits": {
     "train": {
       "path": "data/seed/train.jsonl",
-      "records": 500
+      "records": 708
     },
     "validation": {
       "path": "data/seed/validation.jsonl",
@@ -27,13 +29,18 @@
     "AI-authored examples may contain mistakes or simplistic coverage",
     "Current examples are text-only and do not establish multimodal training capability",
     "The 200 programming examples are AI-authored drafts and require technical review and execution-based verification where applicable",
-    "Programming coverage is introductory and does not replace official language or framework documentation"
+    "Programming coverage is introductory and does not replace official language or framework documentation",
+    "Batch004 adds 208 draft examples across Arabic (Egyptian and Modern Standard), English, Spanish, and French; programming topics are a large share.",
+    "Batch004 structural, exact/near-duplicate and validation-leakage checks passed, but factual correctness, code execution, and dialect quality still require human review.",
+    "Batch004 package metadata labels its records as original/authored; this provenance claim has not been independently verified."
   ],
   "validation_command": "python scripts/check_instruction_dataset.py --data data/seed/train.jsonl",
   "coverage": [
     "Python",
     "JavaScript",
     "HTML and CSS",
-    "algorithms and data structures"
+    "algorithms and data structures",
+    "Python, JavaScript, SQL, web, software design, algorithms, and additional programming languages",
+    "General knowledge, math, science, study skills, writing, and multilingual examples"
   ]
 }
