@@ -77,3 +77,20 @@ These files do not train or run Qwen3.5. The new model path is being introduced 
 
 Project name: **Mostafa AI**  
 Repository: https://github.com/rty247931-alt/zoka-ai
+
+
+## Training scripts added
+
+- `scripts/preflight_gpu.py`: reports Python/dependency/CUDA/GPU information before training.
+- `scripts/train_lora.py`: baseline LoRA/QLoRA fine-tuning entry point; saves a PEFT adapter.
+- `scripts/generate.py`: GPU inference using the base checkpoint plus a saved adapter.
+- `docs/TRAINING_AND_RELEASE.md`: smoke-test commands, data review, evaluation, and release gates.
+
+Start with the smoke test, not a full run:
+
+```bash
+python scripts/preflight_gpu.py
+python scripts/train_lora.py --max-samples 4 --max-length 512 --output outputs/smoke-test
+```
+
+These scripts are a baseline implementation. The selected checkpoint's exact architecture and chat template still need to be verified on the target GPU environment. No trained adapter is included in this repository yet.
