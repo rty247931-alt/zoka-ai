@@ -1,8 +1,8 @@
 {
   "dataset_name": "Mostafa AI Seed Instructions",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "created": "2026-12-02",
-  "provenance": "Original examples composed for this repository with AI assistance; not copied from third-party datasets. The expanded set contains 100 draft training records, including multi-turn conversations and cross-domain tasks.",
+  "provenance": "Original examples composed for this repository with AI assistance; not copied from third-party datasets. The expanded set contains 300 draft training records.",
   "format": "JSONL chat messages",
   "languages": [
     "ar",
@@ -11,7 +11,7 @@
   "splits": {
     "train": {
       "path": "data/seed/train.jsonl",
-      "records": 100
+      "records": 300
     },
     "validation": {
       "path": "data/seed/validation.jsonl",
@@ -22,7 +22,7 @@
   "third_party_sources": [],
   "limitations": [
     "Still too small for meaningful general-purpose fine-tuning",
-    "Requires human factual and language review",
+    "The 200 added examples are AI-authored drafts and require human factual and language review",
     "Not a substitute for a large, licensed, diverse dataset",
     "AI-authored examples may contain mistakes or simplistic coverage",
     "Current examples are text-only and do not establish multimodal training capability"
