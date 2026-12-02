@@ -5,7 +5,7 @@ from pathlib import Path
 import torch
 from datasets import Dataset
 from peft import LoraConfig, get_peft_model, prepare_model_for_kbit_training
-from transformers import AutoModelForCausalLM, AutoTokenizer, DataCollatorForLanguageModeling, Trainer, TrainingArguments
+from transformers import AutoModelForImageTextToText, AutoProcessor, DataCollatorForLanguageModeling, Trainer, TrainingArguments
 
 def load_records(path):
     records = []
@@ -62,7 +62,8 @@ def main():
             bnb_4bit_use_double_quant=True,
             bnb_4bit_compute_dtype=torch.bfloat16 if torch.cuda.is_bf16_supported() else torch.float16,
         )
-    tokenizer = AutoTokenizer.from_pretrained(model_name, trust_remote_code=True)
+    processor = AutoProcessor.from_pretrained(model_name, trust_remote_code=True)
+    tokenizer = processor.tokenizer
     if tokenizer.pad_token is None:
         tokenizer.pad_token = tokenizer.eos_token
     def render(example):
@@ -80,10 +81,10 @@ def main():
     if quant_config is not None:
         kwargs.update({"quantization_config": quant_config, "device_map": "auto"})
     try:
-        model = AutoModelForCausalLM.from_pretrained(model_name, **kwargs)
+        model = AutoModelForImageTextToText.from_pretrained(model_name, **kwargs)
     except Exception as exc:
         raise SystemExit(
-            "Checkpoint did not load as AutoModelForCausalLM; verify architecture and Transformers. "
+            "Checkpoint did not load as AutoModelForImageTextToText; verify architecture and Transformers. "
             f"No training started. Error: {type(exc).__name__}: {exc}"
         ) from exc
     if use_4bit:
@@ -121,7 +122,7 @@ def main():
     trainer.train()
     output.mkdir(parents=True, exist_ok=True)
     model.save_pretrained(output)
-    tokenizer.save_pretrained(output)
+    processor.save_pretrained(output)
     print(f"Saved LoRA adapter and tokenizer to: {output}")
     print("Keep the original base model and its Apache-2.0 notices.")
 
