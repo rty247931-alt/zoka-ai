@@ -23,3 +23,7 @@ jobs:
           python -m pip install --index-url https://download.pytorch.org/whl/cpu torch
       - name: Run unit tests
         run: python -m unittest discover -s tests -v
+      - name: Validate starter training dataset
+        run: python scripts/check_instruction_dataset.py --data data/seed/train.jsonl --min-records 30
+      - name: Validate held-out evaluation dataset
+        run: python scripts/check_instruction_dataset.py --data data/seed/validation.jsonl --min-records 5
