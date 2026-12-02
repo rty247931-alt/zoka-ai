@@ -1,72 +1,79 @@
 # Mostafa AI
 
-Mostafa AI is an independent, experimental language-model project focused on Arabic and English text. It uses its own small decoder-only Transformer implementation and does not call an external AI API.
+Mostafa AI is an independent model-customization project. The goal is to produce and own a customized set of model weights, with no external AI inference API.
 
 ## Current status
 
-The repository contains a tiny byte-level language-model prototype. It is a software starting point, not a trained assistant and not a ChatGPT-level model. The included sample text is only for pipeline smoke tests; it is far too small to teach useful language ability. No trained checkpoint is included yet.
+The repository began with a tiny byte-level Transformer prototype. That prototype is useful for software tests, but it is not a capable general-purpose assistant and is not the foundation selected for the next training stage.
 
-## Project structure
+The selected foundation candidate is **Qwen/Qwen3.5-4B-Base**:
+- 4B language-model parameters.
+- The model card reports support for 201 languages and dialects.
+- The Hugging Face model card lists the Apache 2.0 license.
+- The base checkpoint is intended for fine-tuning and supports LoRA-style adaptation.
 
-- `zoka/model.py`: causal decoder-only Transformer implementation (internal package name retained for compatibility).
-- `zoka/tokenizer.py`: UTF-8 byte tokenizer (256 token IDs).
-- `train.py`: next-byte training with train/validation loss reporting.
-- `chat.py`: terminal generation from a saved checkpoint.
-- `scripts/check_dataset.py`: UTF-8, size, and duplicate-line checks before training.
-- `tests/test_model.py`: tests for tokenization, model output, gradients, causal attention, and generation.
-- `configs/tiny.json`: small prototype model settings.
-- `data/train.txt`: tiny demonstration text only.
+Official model card: https://huggingface.co/Qwen/Qwen3.5-4B-Base
 
-## Run
+This is a foundation-model choice, not a claim that Mostafa AI has already been trained. The first technical milestone is a successful cloud-GPU load and a small fine-tuning smoke test. We will verify the exact Transformers/PEFT compatibility before running a full training job.
 
-Install PyTorch:
+## Training approach
+
+1. Start from the selected open-weight foundation checkpoint.
+2. Prepare a documented, legally usable Arabic/English and multilingual instruction dataset.
+3. Validate the JSONL dataset with `scripts/check_instruction_dataset.py`.
+4. Run a small cloud-GPU compatibility and memory test.
+5. Fine-tune with LoRA/QLoRA where supported, evaluate against a held-out test set, and save Mostafa AI adapter weights.
+6. Keep the base model attribution and license with every distributed model package.
+
+LoRA initially creates a separate adapter containing Mostafa AI's learned changes. It does not mean the original foundation weights were trained from scratch. The adapter can later be packaged with the base model for deployment; we will not claim ownership of the original Qwen base weights.
+
+## Dataset format
+
+Use one JSON object per line in `data/instructions.example.jsonl` (do not put private or sensitive information in training data):
+
+```json
+{"messages":[{"role":"user","content":"ما عاصمة مصر؟"},{"role":"assistant","content":"القاهرة."}]}
+{"messages":[{"role":"user","content":"Translate hello into Arabic."},{"role":"assistant","content":"مرحبًا."}]}
+```
+
+These are format examples only, not a useful training corpus. Replace them with a larger, diverse, licensed dataset and keep a source/license record. Never use private customer records or copyrighted material without permission.
+
+Check a dataset:
+
+```bash
+python scripts/check_instruction_dataset.py --data data/instructions.jsonl
+```
+
+## Environment
+
+The Android tablet can be used to manage the repository and review training results. The 4B checkpoint and meaningful fine-tuning require a cloud GPU; the tablet is not the training machine.
+
+Install the existing prototype dependencies:
 
 ```bash
 pip install -r requirements.txt
 ```
 
-Check the corpus first:
+The separate training environment dependencies are listed in `requirements-train.txt`. Qwen3.5 support requires a recent Transformers build; validate the model load before starting a long job.
 
-```bash
-python scripts/check_dataset.py --data data/train.txt
-```
+## Existing prototype
 
-Run the automated tests:
+The original tiny implementation remains in the repository for regression tests:
+- `zoka/model.py`: tiny causal Transformer.
+- `zoka/tokenizer.py`: UTF-8 byte tokenizer.
+- `train.py` and `chat.py`: prototype-only training and terminal generation.
+- `tests/test_model.py`: prototype unit tests.
 
-```bash
-python -m unittest discover -s tests -v
-```
+These files do not train or run Qwen3.5. The new model path is being introduced separately to avoid breaking the existing tests.
 
-Train after replacing the sample file with a substantially larger, clean, legally usable UTF-8 text corpus:
+## Security and licensing
 
-```bash
-python train.py --data data/train.txt --steps 1000 --batch-size 16 --device auto
-```
+- Do not commit passwords, API keys, private customer records, or other confidential information.
+- Keep dataset source and license records.
+- Preserve the foundation model's Apache 2.0 license and required notices when redistributing.
+- No external AI inference API is part of the intended architecture.
 
-Chat with the resulting checkpoint:
+## Project identity
 
-```bash
-python chat.py --checkpoint checkpoints/mostafa-ai-tiny.pt
-```
-
-The current sample dataset is intentionally too small for training and should fail the dataset size check. Do not use private customer data or copyrighted material without permission. Prefer text that is explicitly licensed for the intended use, and keep a record of each source and its license.
-
-## Compute
-
-The Android tablet can be used to manage this repository and inspect results. Meaningful training will likely require a cloud GPU; the tiny example is not a practical route to a capable assistant by itself. The training script automatically selects CUDA when available, or you can select `--device cpu` or `--device cuda`.
-
-## Roadmap
-
-1. Collect and document a properly licensed Arabic/English dataset.
-2. Run dataset checks and automated tests.
-3. Benchmark memory use and training speed on a cloud GPU.
-4. Improve tokenizer, data pipeline, evaluation, and model size gradually.
-5. Build a user-facing application only after the model has been trained and evaluated.
-
-## Security and data
-
-Never commit passwords, API keys, private customer records, or other confidential information. Avoid putting personal or sensitive information in training data.
-
-## License
-
-A license will be selected before distributing model weights or datasets.
+Project name: **Mostafa AI**  
+Repository: https://github.com/rty247931-alt/zoka-ai
