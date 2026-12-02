@@ -1,0 +1,29 @@
+{
+  "dataset_name": "Mostafa AI Seed Instructions",
+  "version": "0.1.0",
+  "created": "2026-12-02",
+  "provenance": "Original examples composed for this repository with AI assistance; not copied from third-party datasets.",
+  "format": "JSONL chat messages",
+  "languages": [
+    "ar",
+    "en"
+  ],
+  "splits": {
+    "train": {
+      "path": "data/seed/train.jsonl",
+      "records": 40
+    },
+    "validation": {
+      "path": "data/seed/validation.jsonl",
+      "records": 8
+    }
+  },
+  "review_status": "draft_needs_human_review",
+  "third_party_sources": [],
+  "limitations": [
+    "Too small for meaningful general-purpose fine-tuning",
+    "Requires human factual and language review",
+    "Not a substitute for a large, licensed, diverse dataset"
+  ],
+  "validation_command": "python scripts/check_instruction_dataset.py --data data/seed/train.jsonl"
+}
