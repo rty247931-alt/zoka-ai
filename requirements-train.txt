@@ -1,0 +1,9 @@
+# Training environment for the Qwen3.5 fine-tuning path.
+# Qwen3.5 support requires a recent Transformers build; verify model loading first.
+torch>=2.6
+accelerate>=1.2
+datasets>=3.2
+peft>=0.14
+trl>=0.15
+bitsandbytes>=0.45; platform_system == "Linux"
+transformers @ git+https://github.com/huggingface/transformers.git
