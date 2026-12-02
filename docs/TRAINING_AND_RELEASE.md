@@ -43,3 +43,5 @@ Do not call the model ready based only on falling training loss. Build a fixed h
 Release only after the smoke test completes, the adapter saves and reloads, held-out evaluation is reviewed, the model card documents the base model and data sources/licences, no secrets/private data are included, and deployment is tested on the intended GPU host.
 
 The Android tablet is a control/review device, not the training host for this 4B model. Cloud GPU availability and cost must be confirmed before a full run. Base model weights remain subject to their original licence and attribution requirements.
+
+The selected Qwen3.5-4B-Base checkpoint is a vision-language foundation model. The current dataset is text-only; the scripts therefore use the Transformers image-text-to-text model/processor interfaces and pass text conversations only. The first GPU smoke test must verify this exact checkpoint/Transformers combination before any long run.
