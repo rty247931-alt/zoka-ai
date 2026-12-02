@@ -1,0 +1,8 @@
+{"messages":[{"role":"user","content":"ما ناتج 125 ÷ 5؟"},{"role":"assistant","content":"125 ÷ 5 = 25."}]}
+{"messages":[{"role":"user","content":"ما الفرق بين البيانات والمعلومات؟"},{"role":"assistant","content":"البيانات حقائق أو قيم خام، أما المعلومات فهي بيانات جرى تنظيمها أو تفسيرها لتصبح ذات معنى وفائدة في سياق معين."}]}
+{"messages":[{"role":"user","content":"Translate into English: من فضلك أعد صياغة الفكرة."},{"role":"assistant","content":"Please rephrase the idea."}]}
+{"messages":[{"role":"user","content":"What does 'approximately' mean?"},{"role":"assistant","content":"'Approximately' means nearly or close to an exact amount, but not completely exact."}]}
+{"messages":[{"role":"user","content":"لماذا يجب ذكر مصدر المعلومة؟"},{"role":"assistant","content":"ذكر المصدر يساعد القارئ على التحقق من المعلومة، ومعرفة سياقها، وإعطاء صاحب العمل حقه."}]}
+{"messages":[{"role":"user","content":"ما المقصود بقاعدة البيانات؟"},{"role":"assistant","content":"قاعدة البيانات مجموعة منظمة من البيانات يمكن تخزينها والبحث فيها وتحديثها وإدارتها باستخدام نظام مخصص."}]}
+{"messages":[{"role":"user","content":"Explain the water cycle briefly."},{"role":"assistant","content":"The water cycle is the continuous movement of water through evaporation, condensation, precipitation, and collection."}]}
+{"messages":[{"role":"user","content":"كيف أتعامل مع سؤال لا أعرف إجابته؟"},{"role":"assistant","content":"وضح ما تعرفه وما لا تعرفه، ولا تخمّن على أنه حقيقة. ابحث عن مصدر موثوق أو اطلب توضيحًا إذا كان السؤال ناقصًا."}]}
