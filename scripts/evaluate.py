@@ -4,7 +4,7 @@ import json
 from pathlib import Path
 import torch
 from peft import PeftModel
-from transformers import AutoModelForCausalLM, AutoTokenizer
+from transformers import AutoModelForImageTextToText, AutoProcessor
 
 
 def main():
@@ -18,8 +18,8 @@ def main():
     if not torch.cuda.is_available():
         raise SystemExit("CUDA GPU not found. Run evaluation in a GPU environment.")
     dtype = torch.bfloat16 if torch.cuda.is_bf16_supported() else torch.float16
-    tokenizer = AutoTokenizer.from_pretrained(args.base_model, trust_remote_code=True)
-    model = AutoModelForCausalLM.from_pretrained(
+    processor = AutoProcessor.from_pretrained(args.base_model, trust_remote_code=True)
+    model = AutoModelForImageTextToText.from_pretrained(
         args.base_model, torch_dtype=dtype, device_map="auto", trust_remote_code=True
     )
     model = PeftModel.from_pretrained(model, args.adapter)
@@ -35,15 +35,17 @@ def main():
             if messages[-1]["role"] != "assistant":
                 raise ValueError(f"Expected final assistant reference at line {line_number}")
             prompt = messages[:-1]
-            ids = tokenizer.apply_chat_template(
-                prompt, add_generation_prompt=True, return_tensors="pt"
+            inputs = processor.apply_chat_template(
+                prompt, add_generation_prompt=True, tokenize=True,
+                return_dict=True, return_tensors="pt"
             ).to(model.device)
+            input_length = inputs.input_ids.shape[-1]
             with torch.inference_mode():
                 generated = model.generate(
-                    ids, max_new_tokens=args.max_new_tokens, do_sample=False,
-                    pad_token_id=tokenizer.eos_token_id,
+                    **inputs, max_new_tokens=args.max_new_tokens, do_sample=False,
+                    pad_token_id=processor.tokenizer.eos_token_id,
                 )
-            prediction = tokenizer.decode(generated[0][ids.shape[-1]:], skip_special_tokens=True)
+            prediction = processor.decode(generated[0][input_length:], skip_special_tokens=True)
             target.write(json.dumps({
                 "reference": messages[-1]["content"],
                 "prediction": prediction,
