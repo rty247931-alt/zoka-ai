@@ -27,3 +27,6 @@ jobs:
         run: python scripts/check_instruction_dataset.py --data data/seed/train.jsonl --min-records 30
       - name: Validate held-out evaluation dataset
         run: python scripts/check_instruction_dataset.py --data data/seed/validation.jsonl --min-records 5
+
+      - name: Compile training scripts
+        run: python -m compileall -q scripts
