@@ -1,8 +1,8 @@
 {
   "dataset_name": "Mostafa AI Seed Instructions",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "created": "2026-12-02",
-  "provenance": "Original examples composed for this repository with AI assistance; not copied from third-party datasets. The expanded set contains 300 draft training records.",
+  "provenance": "Original examples composed for this repository with AI assistance; not copied from third-party datasets. Version 0.5.0 adds 200 programming-focused draft records to the previous 300 training records.",
   "format": "JSONL chat messages",
   "languages": [
     "ar",
@@ -11,7 +11,7 @@
   "splits": {
     "train": {
       "path": "data/seed/train.jsonl",
-      "records": 300
+      "records": 500
     },
     "validation": {
       "path": "data/seed/validation.jsonl",
@@ -25,7 +25,15 @@
     "The 200 added examples are AI-authored drafts and require human factual and language review",
     "Not a substitute for a large, licensed, diverse dataset",
     "AI-authored examples may contain mistakes or simplistic coverage",
-    "Current examples are text-only and do not establish multimodal training capability"
+    "Current examples are text-only and do not establish multimodal training capability",
+    "The 200 programming examples are AI-authored drafts and require technical review and execution-based verification where applicable",
+    "Programming coverage is introductory and does not replace official language or framework documentation"
   ],
-  "validation_command": "python scripts/check_instruction_dataset.py --data data/seed/train.jsonl"
+  "validation_command": "python scripts/check_instruction_dataset.py --data data/seed/train.jsonl",
+  "coverage": [
+    "Python",
+    "JavaScript",
+    "HTML and CSS",
+    "algorithms and data structures"
+  ]
 }
