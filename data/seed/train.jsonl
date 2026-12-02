@@ -98,3 +98,203 @@
 {"messages":[{"role":"user","content":"A triangle has angles 50° and 60°. Find the third angle and explain."},{"role":"assistant","content":"The angles in a triangle add up to 180°. Add the known angles: 50° + 60° = 110°. Subtract from 180°: 180° − 110° = 70°. The third angle is 70°."}]}
 {"messages":[{"role":"user","content":"كيف أتحقق من ادعاء لا أملك دليلًا كافيًا عليه؟"},{"role":"assistant","content":"صغ الادعاء بوضوح، وابحث عن مصدر أولي أو مرجع موثوق، ثم قارنه بمصادر مستقلة. تحقق من التاريخ والسياق، وإذا لم تكفِ الأدلة فاذكر أن الادعاء غير محسوم بدل تقديمه كحقيقة."}]}
 {"messages":[{"role":"user","content":"What makes a good programming variable name?"},{"role":"assistant","content":"A good variable name is descriptive, concise, and consistent with the language's naming conventions. Prefer `total_price` over vague names like `x` when the variable represents a total price. Avoid names that hide the value's purpose."}]}
+{"messages":[{"role":"user","content":"ما ناتج 12 × 7؟"},{"role":"assistant","content":"12 × 7 = 84."}]}
+{"messages":[{"role":"user","content":"ما ناتج 14 × 6؟"},{"role":"assistant","content":"14 × 6 = 84."}]}
+{"messages":[{"role":"user","content":"ما ناتج 18 × 5؟"},{"role":"assistant","content":"18 × 5 = 90."}]}
+{"messages":[{"role":"user","content":"ما ناتج 23 × 4؟"},{"role":"assistant","content":"23 × 4 = 92."}]}
+{"messages":[{"role":"user","content":"ما ناتج 16 × 9؟"},{"role":"assistant","content":"16 × 9 = 144."}]}
+{"messages":[{"role":"user","content":"ما ناتج 25 × 8؟"},{"role":"assistant","content":"25 × 8 = 200."}]}
+{"messages":[{"role":"user","content":"ما ناتج 32 × 3؟"},{"role":"assistant","content":"32 × 3 = 96."}]}
+{"messages":[{"role":"user","content":"ما ناتج 19 × 7؟"},{"role":"assistant","content":"19 × 7 = 133."}]}
+{"messages":[{"role":"user","content":"ما ناتج 24 × 6؟"},{"role":"assistant","content":"24 × 6 = 144."}]}
+{"messages":[{"role":"user","content":"ما ناتج 15 × 12؟"},{"role":"assistant","content":"15 × 12 = 180."}]}
+{"messages":[{"role":"user","content":"ما ناتج 27 × 5؟"},{"role":"assistant","content":"27 × 5 = 135."}]}
+{"messages":[{"role":"user","content":"ما ناتج 36 × 4؟"},{"role":"assistant","content":"36 × 4 = 144."}]}
+{"messages":[{"role":"user","content":"ما ناتج 42 × 3؟"},{"role":"assistant","content":"42 × 3 = 126."}]}
+{"messages":[{"role":"user","content":"ما ناتج 17 × 8؟"},{"role":"assistant","content":"17 × 8 = 136."}]}
+{"messages":[{"role":"user","content":"ما ناتج 28 × 9؟"},{"role":"assistant","content":"28 × 9 = 252."}]}
+{"messages":[{"role":"user","content":"ما ناتج 13 × 11؟"},{"role":"assistant","content":"13 × 11 = 143."}]}
+{"messages":[{"role":"user","content":"ما ناتج 45 × 2؟"},{"role":"assistant","content":"45 × 2 = 90."}]}
+{"messages":[{"role":"user","content":"ما ناتج 22 × 7؟"},{"role":"assistant","content":"22 × 7 = 154."}]}
+{"messages":[{"role":"user","content":"ما ناتج 31 × 6؟"},{"role":"assistant","content":"31 × 6 = 186."}]}
+{"messages":[{"role":"user","content":"ما ناتج 26 × 5؟"},{"role":"assistant","content":"26 × 5 = 130."}]}
+{"messages":[{"role":"user","content":"احسب 10% من 350."},{"role":"assistant","content":"10% من 350 = 0.1 × 350 = 35."}]}
+{"messages":[{"role":"user","content":"احسب 15% من 200."},{"role":"assistant","content":"15% من 200 = 0.15 × 200 = 30."}]}
+{"messages":[{"role":"user","content":"احسب 20% من 450."},{"role":"assistant","content":"20% من 450 = 0.2 × 450 = 90."}]}
+{"messages":[{"role":"user","content":"احسب 5% من 680."},{"role":"assistant","content":"5% من 680 = 0.05 × 680 = 34."}]}
+{"messages":[{"role":"user","content":"احسب 25% من 240."},{"role":"assistant","content":"25% من 240 = 0.25 × 240 = 60."}]}
+{"messages":[{"role":"user","content":"احسب 30% من 150."},{"role":"assistant","content":"30% من 150 = 0.3 × 150 = 45."}]}
+{"messages":[{"role":"user","content":"احسب 12% من 500."},{"role":"assistant","content":"12% من 500 = 0.12 × 500 = 60."}]}
+{"messages":[{"role":"user","content":"احسب 8% من 750."},{"role":"assistant","content":"8% من 750 = 0.08 × 750 = 60."}]}
+{"messages":[{"role":"user","content":"احسب 40% من 90."},{"role":"assistant","content":"40% من 90 = 0.4 × 90 = 36."}]}
+{"messages":[{"role":"user","content":"احسب 18% من 300."},{"role":"assistant","content":"18% من 300 = 0.18 × 300 = 54."}]}
+{"messages":[{"role":"user","content":"احسب 6% من 1200."},{"role":"assistant","content":"6% من 1200 = 0.06 × 1200 = 72."}]}
+{"messages":[{"role":"user","content":"احسب 35% من 200."},{"role":"assistant","content":"35% من 200 = 0.35 × 200 = 70."}]}
+{"messages":[{"role":"user","content":"احسب 50% من 86."},{"role":"assistant","content":"50% من 86 = 0.5 × 86 = 43."}]}
+{"messages":[{"role":"user","content":"احسب 22% من 250."},{"role":"assistant","content":"22% من 250 = 0.22 × 250 = 55."}]}
+{"messages":[{"role":"user","content":"احسب 4% من 925."},{"role":"assistant","content":"4% من 925 = 0.04 × 925 = 37."}]}
+{"messages":[{"role":"user","content":"احسب 16% من 400."},{"role":"assistant","content":"16% من 400 = 0.16 × 400 = 64."}]}
+{"messages":[{"role":"user","content":"احسب 14% من 350."},{"role":"assistant","content":"14% من 350 = 0.14 × 350 = 49."}]}
+{"messages":[{"role":"user","content":"احسب 9% من 640."},{"role":"assistant","content":"9% من 640 = 0.09 × 640 = 57.6."}]}
+{"messages":[{"role":"user","content":"احسب 28% من 125."},{"role":"assistant","content":"28% من 125 = 0.28 × 125 = 35."}]}
+{"messages":[{"role":"user","content":"احسب 32% من 250."},{"role":"assistant","content":"32% من 250 = 0.32 × 250 = 80."}]}
+{"messages":[{"role":"user","content":"حوّل 3.2 كيلومتر إلى متر."},{"role":"assistant","content":"3.2 كيلومتر تساوي 3200 متر."}]}
+{"messages":[{"role":"user","content":"حوّل 4.5 كيلومتر إلى متر."},{"role":"assistant","content":"4.5 كيلومتر تساوي 4500 متر."}]}
+{"messages":[{"role":"user","content":"حوّل 750 سنتيمتر إلى متر."},{"role":"assistant","content":"750 سنتيمتر تساوي 7.5 متر."}]}
+{"messages":[{"role":"user","content":"حوّل 2.4 متر إلى سنتيمتر."},{"role":"assistant","content":"2.4 متر تساوي 240 سنتيمتر."}]}
+{"messages":[{"role":"user","content":"حوّل 6 كيلوجرام إلى جرام."},{"role":"assistant","content":"6 كيلوجرام تساوي 6000 جرام."}]}
+{"messages":[{"role":"user","content":"حوّل 1.75 كيلوجرام إلى جرام."},{"role":"assistant","content":"1.75 كيلوجرام تساوي 1750 جرام."}]}
+{"messages":[{"role":"user","content":"حوّل 3500 جرام إلى كيلوجرام."},{"role":"assistant","content":"3500 جرام تساوي 3.5 كيلوجرام."}]}
+{"messages":[{"role":"user","content":"حوّل 2.5 لتر إلى ملليلتر."},{"role":"assistant","content":"2.5 لتر تساوي 2500 ملليلتر."}]}
+{"messages":[{"role":"user","content":"حوّل 850 ملليلتر إلى لتر."},{"role":"assistant","content":"850 ملليلتر تساوي 0.85 لتر."}]}
+{"messages":[{"role":"user","content":"حوّل 3 ساعات إلى دقيقة."},{"role":"assistant","content":"3 ساعات تساوي 180 دقيقة."}]}
+{"messages":[{"role":"user","content":"حوّل 2.5 ساعة إلى دقيقة."},{"role":"assistant","content":"2.5 ساعة تساوي 150 دقيقة."}]}
+{"messages":[{"role":"user","content":"حوّل 240 دقيقة إلى ساعة."},{"role":"assistant","content":"240 دقيقة تساوي 4 ساعة."}]}
+{"messages":[{"role":"user","content":"حوّل 5 أيام إلى ساعة."},{"role":"assistant","content":"5 أيام تساوي 120 ساعة."}]}
+{"messages":[{"role":"user","content":"حوّل 2 أسبوع إلى يوم."},{"role":"assistant","content":"2 أسبوع تساوي 14 يوم."}]}
+{"messages":[{"role":"user","content":"حوّل 90 ثانية إلى دقيقة."},{"role":"assistant","content":"90 ثانية تساوي 1.5 دقيقة."}]}
+{"messages":[{"role":"user","content":"حوّل 1.2 كيلومتر إلى متر."},{"role":"assistant","content":"1.2 كيلومتر تساوي 1200 متر."}]}
+{"messages":[{"role":"user","content":"حوّل 0.6 متر إلى سنتيمتر."},{"role":"assistant","content":"0.6 متر تساوي 60 سنتيمتر."}]}
+{"messages":[{"role":"user","content":"حوّل 4.25 لتر إلى ملليلتر."},{"role":"assistant","content":"4.25 لتر تساوي 4250 ملليلتر."}]}
+{"messages":[{"role":"user","content":"حوّل 7.5 كيلوجرام إلى جرام."},{"role":"assistant","content":"7.5 كيلوجرام تساوي 7500 جرام."}]}
+{"messages":[{"role":"user","content":"حوّل 3600 ثانية إلى ساعة."},{"role":"assistant","content":"3600 ثانية تساوي 1 ساعة."}]}
+{"messages":[{"role":"user","content":"ما عاصمة فرنسا؟"},{"role":"assistant","content":"عاصمة فرنسا هي باريس."}]}
+{"messages":[{"role":"user","content":"ما عاصمة إيطاليا؟"},{"role":"assistant","content":"عاصمة إيطاليا هي روما."}]}
+{"messages":[{"role":"user","content":"ما عاصمة إسبانيا؟"},{"role":"assistant","content":"عاصمة إسبانيا هي مدريد."}]}
+{"messages":[{"role":"user","content":"ما عاصمة ألمانيا؟"},{"role":"assistant","content":"عاصمة ألمانيا هي برلين."}]}
+{"messages":[{"role":"user","content":"ما عاصمة كندا؟"},{"role":"assistant","content":"عاصمة كندا هي أوتاوا."}]}
+{"messages":[{"role":"user","content":"ما عاصمة أستراليا؟"},{"role":"assistant","content":"عاصمة أستراليا هي كانبرا."}]}
+{"messages":[{"role":"user","content":"ما عاصمة البرازيل؟"},{"role":"assistant","content":"عاصمة البرازيل هي برازيليا."}]}
+{"messages":[{"role":"user","content":"ما عاصمة الهند؟"},{"role":"assistant","content":"عاصمة الهند هي نيودلهي."}]}
+{"messages":[{"role":"user","content":"ما عاصمة الصين؟"},{"role":"assistant","content":"عاصمة الصين هي بكين."}]}
+{"messages":[{"role":"user","content":"ما عاصمة المغرب؟"},{"role":"assistant","content":"عاصمة المغرب هي الرباط."}]}
+{"messages":[{"role":"user","content":"ما عاصمة تونس؟"},{"role":"assistant","content":"عاصمة تونس هي تونس."}]}
+{"messages":[{"role":"user","content":"ما عاصمة الأردن؟"},{"role":"assistant","content":"عاصمة الأردن هي عمّان."}]}
+{"messages":[{"role":"user","content":"ما عاصمة السعودية؟"},{"role":"assistant","content":"عاصمة السعودية هي الرياض."}]}
+{"messages":[{"role":"user","content":"ما عاصمة الإمارات العربية المتحدة؟"},{"role":"assistant","content":"عاصمة الإمارات العربية المتحدة هي أبوظبي."}]}
+{"messages":[{"role":"user","content":"ما عاصمة العراق؟"},{"role":"assistant","content":"عاصمة العراق هي بغداد."}]}
+{"messages":[{"role":"user","content":"ما عاصمة اليونان؟"},{"role":"assistant","content":"عاصمة اليونان هي أثينا."}]}
+{"messages":[{"role":"user","content":"ما عاصمة النرويج؟"},{"role":"assistant","content":"عاصمة النرويج هي أوسلو."}]}
+{"messages":[{"role":"user","content":"ما عاصمة السويد؟"},{"role":"assistant","content":"عاصمة السويد هي ستوكهولم."}]}
+{"messages":[{"role":"user","content":"ما عاصمة كوريا الجنوبية؟"},{"role":"assistant","content":"عاصمة كوريا الجنوبية هي سيول."}]}
+{"messages":[{"role":"user","content":"ما عاصمة المكسيك؟"},{"role":"assistant","content":"عاصمة المكسيك هي مكسيكو سيتي."}]}
+{"messages":[{"role":"user","content":"ما معنى الكلمة الإنجليزية \"accurate\"؟"},{"role":"assistant","content":"تعني \"accurate\" دقيق أو صحيح بدرجة عالية، ويحدد السياق الترجمة الأنسب."}]}
+{"messages":[{"role":"user","content":"ما معنى الكلمة الإنجليزية \"benefit\"؟"},{"role":"assistant","content":"تعني \"benefit\" فائدة أو منفعة، ويحدد السياق الترجمة الأنسب."}]}
+{"messages":[{"role":"user","content":"ما معنى الكلمة الإنجليزية \"compare\"؟"},{"role":"assistant","content":"تعني \"compare\" يقارن بين شيئين أو أكثر، ويحدد السياق الترجمة الأنسب."}]}
+{"messages":[{"role":"user","content":"ما معنى الكلمة الإنجليزية \"describe\"؟"},{"role":"assistant","content":"تعني \"describe\" يصف شيئًا أو يوضح صفاته، ويحدد السياق الترجمة الأنسب."}]}
+{"messages":[{"role":"user","content":"ما معنى الكلمة الإنجليزية \"evidence\"؟"},{"role":"assistant","content":"تعني \"evidence\" دليل يدعم ادعاءً، ويحدد السياق الترجمة الأنسب."}]}
+{"messages":[{"role":"user","content":"ما معنى الكلمة الإنجليزية \"improve\"؟"},{"role":"assistant","content":"تعني \"improve\" يحسّن أو يجعل الشيء أفضل، ويحدد السياق الترجمة الأنسب."}]}
+{"messages":[{"role":"user","content":"ما معنى الكلمة الإنجليزية \"maintain\"؟"},{"role":"assistant","content":"تعني \"maintain\" يحافظ على شيء، ويحدد السياق الترجمة الأنسب."}]}
+{"messages":[{"role":"user","content":"ما معنى الكلمة الإنجليزية \"method\"؟"},{"role":"assistant","content":"تعني \"method\" طريقة أو أسلوب منظم، ويحدد السياق الترجمة الأنسب."}]}
+{"messages":[{"role":"user","content":"ما معنى الكلمة الإنجليزية \"notice\"؟"},{"role":"assistant","content":"تعني \"notice\" يلاحظ أو ينتبه، ويحدد السياق الترجمة الأنسب."}]}
+{"messages":[{"role":"user","content":"ما معنى الكلمة الإنجليزية \"require\"؟"},{"role":"assistant","content":"تعني \"require\" يتطلب أو يحتاج إلى، ويحدد السياق الترجمة الأنسب."}]}
+{"messages":[{"role":"user","content":"ما معنى الكلمة الإنجليزية \"similar\"؟"},{"role":"assistant","content":"تعني \"similar\" متشابه، ويحدد السياق الترجمة الأنسب."}]}
+{"messages":[{"role":"user","content":"ما معنى الكلمة الإنجليزية \"specific\"؟"},{"role":"assistant","content":"تعني \"specific\" محدد وليس عامًا، ويحدد السياق الترجمة الأنسب."}]}
+{"messages":[{"role":"user","content":"ما معنى الكلمة الإنجليزية \"support\"؟"},{"role":"assistant","content":"تعني \"support\" يدعم أو يساند، ويحدد السياق الترجمة الأنسب."}]}
+{"messages":[{"role":"user","content":"ما معنى الكلمة الإنجليزية \"available\"؟"},{"role":"assistant","content":"تعني \"available\" متاح للاستخدام، ويحدد السياق الترجمة الأنسب."}]}
+{"messages":[{"role":"user","content":"ما معنى الكلمة الإنجليزية \"avoid\"؟"},{"role":"assistant","content":"تعني \"avoid\" يتجنب، ويحدد السياق الترجمة الأنسب."}]}
+{"messages":[{"role":"user","content":"ما معنى الكلمة الإنجليزية \"consider\"؟"},{"role":"assistant","content":"تعني \"consider\" يأخذ أمرًا في الاعتبار، ويحدد السياق الترجمة الأنسب."}]}
+{"messages":[{"role":"user","content":"ما معنى الكلمة الإنجليزية \"develop\"؟"},{"role":"assistant","content":"تعني \"develop\" يطور أو ينمي، ويحدد السياق الترجمة الأنسب."}]}
+{"messages":[{"role":"user","content":"ما معنى الكلمة الإنجليزية \"explain\"؟"},{"role":"assistant","content":"تعني \"explain\" يشرح أو يوضح، ويحدد السياق الترجمة الأنسب."}]}
+{"messages":[{"role":"user","content":"ما معنى الكلمة الإنجليزية \"independent\"؟"},{"role":"assistant","content":"تعني \"independent\" مستقل، ويحدد السياق الترجمة الأنسب."}]}
+{"messages":[{"role":"user","content":"ما معنى الكلمة الإنجليزية \"reliable\"؟"},{"role":"assistant","content":"تعني \"reliable\" موثوق ويمكن الاعتماد عليه، ويحدد السياق الترجمة الأنسب."}]}
+{"messages":[{"role":"user","content":"اشرح مصطلح المتغير في البرمجة."},{"role":"assistant","content":"اسم يشير إلى قيمة يستخدمها البرنامج وقد تتغير أثناء التنفيذ."}]}
+{"messages":[{"role":"user","content":"اشرح مصطلح الدالة في البرمجة."},{"role":"assistant","content":"جزء قابل لإعادة الاستخدام ينفذ مهمة محددة وقد يستقبل مدخلات ويعيد نتيجة."}]}
+{"messages":[{"role":"user","content":"اشرح مصطلح الحلقة التكرارية في البرمجة."},{"role":"assistant","content":"بنية تنفذ تعليمات عدة مرات وفق شرط أو عدد محدد."}]}
+{"messages":[{"role":"user","content":"اشرح مصطلح الشرط في البرمجة."},{"role":"assistant","content":"تعليمة تجعل البرنامج يختار مسارًا بناءً على تعبير منطقي."}]}
+{"messages":[{"role":"user","content":"اشرح مصطلح المصفوفة في البرمجة."},{"role":"assistant","content":"بنية تخزن مجموعة عناصر يمكن الوصول إليها باستخدام فهارس."}]}
+{"messages":[{"role":"user","content":"اشرح مصطلح القاموس في Python في البرمجة."},{"role":"assistant","content":"بنية تربط مفاتيح بقيم للوصول إلى القيمة باستخدام مفتاحها."}]}
+{"messages":[{"role":"user","content":"اشرح مصطلح واجهة API في البرمجة."},{"role":"assistant","content":"قواعد تسمح لبرامج مختلفة بالتواصل وتبادل البيانات."}]}
+{"messages":[{"role":"user","content":"اشرح مصطلح قاعدة البيانات في البرمجة."},{"role":"assistant","content":"مجموعة منظمة من البيانات يمكن تخزينها والبحث فيها وتحديثها."}]}
+{"messages":[{"role":"user","content":"اشرح مصطلح الخادم في البرمجة."},{"role":"assistant","content":"برنامج أو جهاز يقدم خدمات لأجهزة أو برامج أخرى عبر شبكة."}]}
+{"messages":[{"role":"user","content":"اشرح مصطلح العميل في البرمجة."},{"role":"assistant","content":"برنامج يطلب خدمة أو بيانات من خادم."}]}
+{"messages":[{"role":"user","content":"اشرح مصطلح تصحيح الأخطاء في البرمجة."},{"role":"assistant","content":"اكتشاف الأخطاء البرمجية وفهم أسبابها وإصلاحها ثم اختبار الإصلاح."}]}
+{"messages":[{"role":"user","content":"اشرح مصطلح إدارة الإصدارات في البرمجة."},{"role":"assistant","content":"تسجيل تغييرات الملفات لتتبعها ومراجعتها والعودة إلى نسخ سابقة."}]}
+{"messages":[{"role":"user","content":"اشرح مصطلح اختبار الوحدة في البرمجة."},{"role":"assistant","content":"اختبار يفحص وظيفة صغيرة من البرنامج بصورة مستقلة قدر الإمكان."}]}
+{"messages":[{"role":"user","content":"اشرح مصطلح التوثيق البرمجي في البرمجة."},{"role":"assistant","content":"شرح طريقة استخدام البرنامج وبنيته وواجهاته."}]}
+{"messages":[{"role":"user","content":"اشرح مصطلح المكتبة البرمجية في البرمجة."},{"role":"assistant","content":"مجموعة شيفرات جاهزة يمكن استدعاؤها لتنفيذ وظائف."}]}
+{"messages":[{"role":"user","content":"اشرح مصطلح إطار العمل في البرمجة."},{"role":"assistant","content":"هيكل وأدوات توفر نمطًا منظمًا لبناء التطبيقات."}]}
+{"messages":[{"role":"user","content":"اشرح مصطلح التخزين المؤقت في البرمجة."},{"role":"assistant","content":"الاحتفاظ المؤقت بنسخة من البيانات لتسريع الوصول."}]}
+{"messages":[{"role":"user","content":"اشرح مصطلح التشفير في البرمجة."},{"role":"assistant","content":"تحويل البيانات إلى صيغة لا تفهم عادةً دون مفتاح مناسب."}]}
+{"messages":[{"role":"user","content":"اشرح مصطلح التحقق من المدخلات في البرمجة."},{"role":"assistant","content":"فحص البيانات للتأكد من مطابقتها للأنواع والقيم المتوقعة."}]}
+{"messages":[{"role":"user","content":"اشرح مصطلح نقطة نهاية API في البرمجة."},{"role":"assistant","content":"عنوان محدد يستقبل طلبًا لتنفيذ عملية أو إرجاع بيانات."}]}
+{"messages":[{"role":"user","content":"ما المقصود بمفهوم التكاثف؟"},{"role":"assistant","content":"تحول المادة من الحالة الغازية إلى السائلة عند فقدان طاقة حرارية."}]}
+{"messages":[{"role":"user","content":"ما المقصود بمفهوم التجمد؟"},{"role":"assistant","content":"تحول السائل إلى الحالة الصلبة عند درجة التجمد المناسبة."}]}
+{"messages":[{"role":"user","content":"ما المقصود بمفهوم الانصهار؟"},{"role":"assistant","content":"تحول المادة من الحالة الصلبة إلى السائلة عند اكتساب طاقة."}]}
+{"messages":[{"role":"user","content":"ما المقصود بمفهوم التنفس الخلوي؟"},{"role":"assistant","content":"عملية تحول الخلايا من خلالها طاقة الغذاء إلى صورة قابلة للاستخدام."}]}
+{"messages":[{"role":"user","content":"ما المقصود بمفهوم الحمض؟"},{"role":"assistant","content":"مادة تمنح أيونات الهيدروجين وفق تعريف برونستد-لوري."}]}
+{"messages":[{"role":"user","content":"ما المقصود بمفهوم القاعدة؟"},{"role":"assistant","content":"مادة تستقبل أيونات الهيدروجين وفق تعريف برونستد-لوري."}]}
+{"messages":[{"role":"user","content":"ما المقصود بمفهوم الذرة؟"},{"role":"assistant","content":"أصغر وحدة من العنصر تحتفظ بهويته الكيميائية."}]}
+{"messages":[{"role":"user","content":"ما المقصود بمفهوم الجزيء؟"},{"role":"assistant","content":"مجموعة من ذرتين أو أكثر ترتبط كيميائيًا."}]}
+{"messages":[{"role":"user","content":"ما المقصود بمفهوم العنصر الكيميائي؟"},{"role":"assistant","content":"مادة تتكون من نوع واحد من الذرات ويحددها عدد البروتونات."}]}
+{"messages":[{"role":"user","content":"ما المقصود بمفهوم المركب الكيميائي؟"},{"role":"assistant","content":"مادة تنتج من اتحاد عنصرين أو أكثر كيميائيًا بنسب محددة."}]}
+{"messages":[{"role":"user","content":"ما المقصود بمفهوم القوة؟"},{"role":"assistant","content":"تأثير يمكن أن يغير حركة جسم أو شكله وله مقدار واتجاه."}]}
+{"messages":[{"role":"user","content":"ما المقصود بمفهوم السرعة المتوسطة؟"},{"role":"assistant","content":"المسافة الكلية المقطوعة مقسومة على الزمن الكلي."}]}
+{"messages":[{"role":"user","content":"ما المقصود بمفهوم التسارع؟"},{"role":"assistant","content":"معدل تغير السرعة المتجهة بالنسبة إلى الزمن."}]}
+{"messages":[{"role":"user","content":"ما المقصود بمفهوم الطاقة الحركية؟"},{"role":"assistant","content":"طاقة يمتلكها الجسم بسبب حركته."}]}
+{"messages":[{"role":"user","content":"ما المقصود بمفهوم الطاقة الكامنة؟"},{"role":"assistant","content":"طاقة مرتبطة بموضع الجسم أو حالته في نظام ما."}]}
+{"messages":[{"role":"user","content":"ما المقصود بمفهوم السلسلة الغذائية؟"},{"role":"assistant","content":"تمثيل يوضح انتقال الطاقة بين الكائنات عبر التغذي."}]}
+{"messages":[{"role":"user","content":"ما المقصود بمفهوم المنتج البيئي؟"},{"role":"assistant","content":"كائن مثل النبات يصنع مادته العضوية باستخدام مصدر طاقة."}]}
+{"messages":[{"role":"user","content":"ما المقصود بمفهوم المحلل البيئي؟"},{"role":"assistant","content":"كائن يفكك المواد العضوية ويساعد على إعادة العناصر للبيئة."}]}
+{"messages":[{"role":"user","content":"ما المقصود بمفهوم التكيف الحيوي؟"},{"role":"assistant","content":"صفة موروثة تساعد الكائن على البقاء والتكاثر في بيئة معينة."}]}
+{"messages":[{"role":"user","content":"ما المقصود بمفهوم الموطن البيئي؟"},{"role":"assistant","content":"المكان والظروف التي يعيش فيها كائن وتتوفر احتياجاته."}]}
+{"messages":[{"role":"user","content":"عرّف الفرضية في سياق البحث."},{"role":"assistant","content":"توقع أو تفسير قابل للاختبار."}]}
+{"messages":[{"role":"user","content":"عرّف العينة العشوائية في سياق البحث."},{"role":"assistant","content":"عينة تختار عناصرها بطريقة تمنح أفراد المجتمع فرص اختيار معروفة."}]}
+{"messages":[{"role":"user","content":"عرّف التحيز في سياق البحث."},{"role":"assistant","content":"ميل منهجي يؤثر في جمع المعلومات أو تفسيرها."}]}
+{"messages":[{"role":"user","content":"عرّف المصدر الأولي في سياق البحث."},{"role":"assistant","content":"مادة أصلية مرتبطة مباشرة بالحدث أو التجربة."}]}
+{"messages":[{"role":"user","content":"عرّف المصدر الثانوي في سياق البحث."},{"role":"assistant","content":"عمل يفسر أو يحلل أو يلخص مصادر أصلية."}]}
+{"messages":[{"role":"user","content":"عرّف الاستبيان في سياق البحث."},{"role":"assistant","content":"أداة لجمع إجابات المشاركين عن أسئلة منظمة."}]}
+{"messages":[{"role":"user","content":"عرّف المقابلة البحثية في سياق البحث."},{"role":"assistant","content":"طريقة لجمع المعلومات عبر أسئلة يطرحها الباحث."}]}
+{"messages":[{"role":"user","content":"عرّف المتوسط الحسابي في سياق البحث."},{"role":"assistant","content":"مجموع القيم مقسومًا على عددها."}]}
+{"messages":[{"role":"user","content":"عرّف الوسيط في سياق البحث."},{"role":"assistant","content":"القيمة الوسطى بعد ترتيب البيانات."}]}
+{"messages":[{"role":"user","content":"عرّف المنوال في سياق البحث."},{"role":"assistant","content":"القيمة الأكثر تكرارًا في مجموعة البيانات."}]}
+{"messages":[{"role":"user","content":"عرّف الارتباط في سياق البحث."},{"role":"assistant","content":"وصف لمدى تغير متغيرين معًا ولا يثبت السببية."}]}
+{"messages":[{"role":"user","content":"عرّف السببية في سياق البحث."},{"role":"assistant","content":"علاقة يكون فيها تغير عامل سببًا في تغير نتيجة."}]}
+{"messages":[{"role":"user","content":"عرّف مجموعة المقارنة في سياق البحث."},{"role":"assistant","content":"مجموعة تستخدم لمقارنة النتائج مع مجموعة تعرضت للعامل المدروس."}]}
+{"messages":[{"role":"user","content":"عرّف قابلية التكرار في سياق البحث."},{"role":"assistant","content":"إمكانية الحصول على نتائج متقاربة عند تكرار الإجراء."}]}
+{"messages":[{"role":"user","content":"عرّف الاستشهاد في سياق البحث."},{"role":"assistant","content":"إشارة إلى المصدر الذي استخدمت منه معلومة أو فكرة."}]}
+{"messages":[{"role":"user","content":"عرّف مراجعة الأقران في سياق البحث."},{"role":"assistant","content":"فحص العمل العلمي من مختصين في المجال."}]}
+{"messages":[{"role":"user","content":"عرّف هامش الخطأ في سياق البحث."},{"role":"assistant","content":"مدى يوضح عدم اليقين حول تقدير إحصائي."}]}
+{"messages":[{"role":"user","content":"عرّف البيانات النوعية في سياق البحث."},{"role":"assistant","content":"بيانات تصف صفات أو فئات أو تجارب."}]}
+{"messages":[{"role":"user","content":"عرّف البيانات الكمية في سياق البحث."},{"role":"assistant","content":"بيانات رقمية تمثل مقادير أو أعدادًا."}]}
+{"messages":[{"role":"user","content":"عرّف المنهجية في سياق البحث."},{"role":"assistant","content":"وصف منظم للطرق والإجراءات المستخدمة في البحث."}]}
+{"messages":[{"role":"user","content":"اشرح المصطلح البيئي: التنوع الحيوي."},{"role":"assistant","content":"تنوع الكائنات الحية والاختلافات بينها داخل الأنواع وبينها وبين الأنظمة البيئية."}]}
+{"messages":[{"role":"user","content":"اشرح المصطلح البيئي: إعادة الاستخدام."},{"role":"assistant","content":"استعمال المنتج مرة أخرى بدل التخلص منه."}]}
+{"messages":[{"role":"user","content":"اشرح المصطلح البيئي: إعادة التدوير."},{"role":"assistant","content":"معالجة المواد المستعملة لتحويلها إلى مواد أو منتجات جديدة."}]}
+{"messages":[{"role":"user","content":"اشرح المصطلح البيئي: البصمة الكربونية."},{"role":"assistant","content":"إجمالي انبعاثات غازات الدفيئة المرتبطة بنشاط أو منتج."}]}
+{"messages":[{"role":"user","content":"اشرح المصطلح البيئي: الطاقة المتجددة."},{"role":"assistant","content":"طاقة من مصادر تتجدد طبيعيًا مثل الشمس والرياح."}]}
+{"messages":[{"role":"user","content":"اشرح المصطلح البيئي: الوقود الأحفوري."},{"role":"assistant","content":"وقود مثل الفحم والنفط والغاز تكون عبر عمليات جيولوجية طويلة."}]}
+{"messages":[{"role":"user","content":"اشرح المصطلح البيئي: التصحر."},{"role":"assistant","content":"تدهور الأراضي في المناطق الجافة وشبه الجافة بما يقلل إنتاجيتها."}]}
+{"messages":[{"role":"user","content":"اشرح المصطلح البيئي: التعرية."},{"role":"assistant","content":"نقل التربة وفتات الصخور بفعل الماء أو الرياح أو الجليد."}]}
+{"messages":[{"role":"user","content":"اشرح المصطلح البيئي: الموارد المائية."},{"role":"assistant","content":"المياه المتاحة للاستخدام في الأنهار والبحيرات والمياه الجوفية."}]}
+{"messages":[{"role":"user","content":"اشرح المصطلح البيئي: الاستدامة."},{"role":"assistant","content":"تلبية احتياجات الحاضر دون الإضرار بقدرة الأجيال القادمة."}]}
+{"messages":[{"role":"user","content":"اشرح المصطلح البيئي: التلوث الضوضائي."},{"role":"assistant","content":"أصوات غير مرغوبة قد تؤثر في الراحة والصحة والبيئة."}]}
+{"messages":[{"role":"user","content":"اشرح المصطلح البيئي: الموطن الطبيعي."},{"role":"assistant","content":"البيئة التي يعيش فيها نوع من الكائنات بصورة طبيعية."}]}
+{"messages":[{"role":"user","content":"اشرح المصطلح البيئي: الاحتباس الحراري."},{"role":"assistant","content":"ارتفاع متوسط حرارة الأرض بسبب زيادة غازات الدفيئة."}]}
+{"messages":[{"role":"user","content":"اشرح المصطلح البيئي: غازات الدفيئة."},{"role":"assistant","content":"غازات تمتص وتعيد إصدار الأشعة تحت الحمراء فتؤثر في حرارة الأرض."}]}
+{"messages":[{"role":"user","content":"اشرح المصطلح البيئي: ترشيد الطاقة."},{"role":"assistant","content":"استخدام الطاقة بكفاءة وتقليل الهدر دون إلغاء الحاجة الأساسية."}]}
+{"messages":[{"role":"user","content":"اشرح المصطلح البيئي: الأمن الغذائي."},{"role":"assistant","content":"توافر غذاء كافٍ وآمن ومغذٍ وإمكانية الوصول إليه بانتظام."}]}
+{"messages":[{"role":"user","content":"اشرح المصطلح البيئي: التنوع الزراعي."},{"role":"assistant","content":"تنوع المحاصيل والأصناف والكائنات المرتبطة بالنظم الزراعية."}]}
+{"messages":[{"role":"user","content":"اشرح المصطلح البيئي: التشجير."},{"role":"assistant","content":"زراعة الأشجار في مناطق مناسبة لتحسين الغطاء النباتي."}]}
+{"messages":[{"role":"user","content":"اشرح المصطلح البيئي: المياه الجوفية."},{"role":"assistant","content":"مياه توجد تحت سطح الأرض داخل مسام الصخور والرواسب."}]}
+{"messages":[{"role":"user","content":"اشرح المصطلح البيئي: إدارة النفايات."},{"role":"assistant","content":"جمع النفايات وفرزها ومعالجتها والتخلص منها بطريقة تقلل الضرر."}]}
+{"messages":[{"role":"user","content":"ما أول خطوة عند مواجهة مشكلة غير واضحة؟"},{"role":"assistant","content":"صِف المشكلة بدقة، وحدد ما يحدث وما المتوقع، ثم اجمع المعلومات قبل اختيار الحل."}]}
+{"messages":[{"role":"user","content":"كيف أرتب مهمة كبيرة؟"},{"role":"assistant","content":"قسّمها إلى مراحل صغيرة، وحدد نتيجة وموعدًا لكل مرحلة، ثم راجع التقدم."}]}
+{"messages":[{"role":"user","content":"كيف أتأكد أنني فهمت التعليمات؟"},{"role":"assistant","content":"أعد صياغة المطلوب بكلماتك وحدد الناتج والقيود واسأل عن النقاط الغامضة."}]}
+{"messages":[{"role":"user","content":"ما فائدة كتابة قائمة مهام؟"},{"role":"assistant","content":"تساعد على رؤية الأعمال المطلوبة وترتيبها ومتابعة إنجازها."}]}
+{"messages":[{"role":"user","content":"كيف أقدم ملاحظة محترمة؟"},{"role":"assistant","content":"اذكر الجزء المحدد واشرح أثره بهدوء واقترح تحسينًا دون مهاجمة الشخص."}]}
+{"messages":[{"role":"user","content":"ما أهمية الاستماع النشط؟"},{"role":"assistant","content":"يساعد على فهم مقصد المتحدث ويقلل سوء الفهم من خلال التركيز وطرح أسئلة مناسبة."}]}
+{"messages":[{"role":"user","content":"كيف أتعامل مع معلومة متناقضة بين مصدرين؟"},{"role":"assistant","content":"افحص تاريخ كل مصدر ومنهجه وأدلته واستقلاله وابحث عن مصدر أولي."}]}
+{"messages":[{"role":"user","content":"ما معنى التفكير المنطقي؟"},{"role":"assistant","content":"ربط المقدمات بالنتائج وفق قواعد واضحة وفحص ما إذا كانت النتيجة تتبع منها."}]}
+{"messages":[{"role":"user","content":"لماذا أراجع العمل قبل تسليمه؟"},{"role":"assistant","content":"لأن المراجعة تكشف الأخطاء والنواقص وتحسن الوضوح وتؤكد مطابقة العمل للمطلوب."}]}
+{"messages":[{"role":"user","content":"كيف أختار عنوانًا مناسبًا لمقال؟"},{"role":"assistant","content":"اجعله موجزًا ومحددًا ويعكس الفكرة الرئيسية دون مبالغة."}]}
+{"messages":[{"role":"user","content":"ما فائدة تحديد الجمهور قبل الكتابة؟"},{"role":"assistant","content":"يساعد على اختيار المفردات ومستوى التفصيل والأمثلة والنبرة المناسبة."}]}
+{"messages":[{"role":"user","content":"كيف أفرق بين العاجل والمهم؟"},{"role":"assistant","content":"العاجل يحتاج استجابة قريبة زمنيًا، أما المهم فيؤثر في الأهداف والنتائج."}]}
+{"messages":[{"role":"user","content":"ما المقصود بالتعاون؟"},{"role":"assistant","content":"مساهمة عدة أشخاص في هدف مشترك مع تنسيق الأدوار وتبادل المعلومات."}]}
+{"messages":[{"role":"user","content":"كيف أستفيد من الخطأ في التعلم؟"},{"role":"assistant","content":"حدد سبب الخطأ وافهم القاعدة التي فاتتك ثم جرّب مثالًا مشابهًا."}]}
+{"messages":[{"role":"user","content":"ما معنى المرونة في حل المشكلات؟"},{"role":"assistant","content":"القدرة على تعديل الخطة أو تجربة أسلوب بديل عندما تتغير الظروف."}]}
+{"messages":[{"role":"user","content":"لماذا يجب توضيح الافتراضات؟"},{"role":"assistant","content":"لأن الافتراضات تؤثر في النتيجة وذكرها يسمح بمراجعتها وتصحيحها."}]}
+{"messages":[{"role":"user","content":"كيف أكتب طلب مساعدة تقنية واضحًا؟"},{"role":"assistant","content":"اذكر السياق والمشكلة وما جربته والسؤال المحدد، ولا تشارك كلمات مرور أو بيانات خاصة."}]}
+{"messages":[{"role":"user","content":"ما أهمية احترام وقت الآخرين؟"},{"role":"assistant","content":"يساعد على تنظيم التعاون وبناء الثقة وجعل المواعيد قابلة للتخطيط."}]}
+{"messages":[{"role":"user","content":"كيف أختصر نصًا طويلًا؟"},{"role":"assistant","content":"حدد الفكرة الأساسية والنقاط الضرورية واحذف التكرار ثم تحقق من عدم تغيير المعنى."}]}
+{"messages":[{"role":"user","content":"ما الفرق بين الهدف والوسيلة؟"},{"role":"assistant","content":"الهدف هو النتيجة المراد الوصول إليها، والوسيلة هي الطريقة المستخدمة لتحقيقها."}]}
