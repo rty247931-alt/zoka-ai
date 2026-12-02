@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#101827">
+  <meta name="description" content="Mostafa AI - مساعدك الذكي">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="stylesheet" href="/style.css">
+  <title>Mostafa AI</title>
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="brand"><div class="logo">M</div><div><strong>Mostafa AI</strong><small>مساعدك الذكي</small></div></div>
+      <button id="new-chat" class="new-chat" type="button">＋ محادثة جديدة</button>
+    </header>
+    <main id="messages" class="messages" aria-live="polite">
+      <section class="welcome" id="welcome">
+        <div class="welcome-logo">M</div>
+        <h1>أهلاً بك في Mostafa AI</h1>
+        <p>اسألني أي سؤال، وسأحاول مساعدتك.</p>
+        <div class="suggestions">
+          <button type="button" data-prompt="اشرح لي الذكاء الاصطناعي بطريقة بسيطة">اشرح لي الذكاء الاصطناعي</button>
+          <button type="button" data-prompt="ساعدني في كتابة خطة لمشروع صغير">ساعدني في مشروع</button>
+          <button type="button" data-prompt="علّمني معلومة علمية جديدة">علّمني شيئًا جديدًا</button>
+        </div>
+      </section>
+    </main>
+    <form id="chat-form" class="composer">
+      <textarea id="message" rows="1" maxlength="8000" placeholder="اكتب رسالتك هنا..." aria-label="رسالتك" required></textarea>
+      <button id="send" type="submit" aria-label="إرسال">➤</button>
+      <div class="hint">تحقق من المعلومات المهمة بنفسك. قد يخطئ الذكاء الاصطناعي أحيانًا.</div>
+    </form>
+    <div id="status" class="status">جارٍ الاتصال...</div>
+  </div>
+  <script src="/app.js"></script>
+</body>
+</html>
