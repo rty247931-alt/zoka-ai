@@ -94,3 +94,5 @@ python scripts/train_lora.py --max-samples 4 --max-length 512 --output outputs/s
 ```
 
 These scripts are a baseline implementation. The selected checkpoint's exact architecture and chat template still need to be verified on the target GPU environment. No trained adapter is included in this repository yet.
+
+The Qwen3.5 checkpoint is multimodal (vision-language), so the training and inference scripts use Transformers' image-text-to-text model and processor classes even though the current seed corpus is text-only. See the official [Qwen3.5 model documentation](https://huggingface.co/docs/transformers/model_doc/qwen3_5).
