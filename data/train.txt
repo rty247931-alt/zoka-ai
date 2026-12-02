@@ -1,8 +1,8 @@
-أهلا بك في مشروع زوكا للذكاء الاصطناعي.
-هذا نموذج تجريبي صغير يتعلم توقع الحرف التالي من النص.
+أهلا بك في مشروع Mostafa AI للذكاء الاصطناعي.
+هذا نموذج تجريبي صغير يتعلم توقع الرمز التالي من النص.
 اللغة العربية تحتاج إلى بيانات عربية كثيرة ومتنوعة ونظيفة.
 يمكن للنموذج أن يتعلم الأنماط من أمثلة التدريب، لكنه لا يفهم العالم مثل الإنسان.
-Hello and welcome to the ZOKA AI experimental project.
+Hello and welcome to the Mostafa AI experimental project.
 This tiny language model learns to predict the next byte in a sequence.
 Good training data should be accurate, diverse, licensed, and carefully reviewed.
 A small prototype is useful for testing code, not for reliable answers.
