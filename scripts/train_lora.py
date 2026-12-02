@@ -1,6 +1,8 @@
 """Baseline LoRA/QLoRA fine-tuning entry point. Saves an adapter, not base weights."""
 import argparse
+import inspect
 import json
+import math
 from pathlib import Path
 import torch
 from datasets import Dataset
@@ -100,21 +102,41 @@ def main():
     model.print_trainable_parameters()
     training = config.get("training", {})
     output = Path(args.output)
-    train_args = TrainingArguments(
-        output_dir=str(output),
-        learning_rate=float(training.get("learning_rate", 1e-4)),
-        per_device_train_batch_size=int(training.get("per_device_train_batch_size", 1)),
-        gradient_accumulation_steps=int(training.get("gradient_accumulation_steps", 8)),
-        num_train_epochs=float(training.get("num_train_epochs", 1)),
-        warmup_ratio=float(training.get("warmup_ratio", 0.03)),
-        logging_steps=int(training.get("logging_steps", 5)),
-        save_steps=int(training.get("save_steps", 100)), save_total_limit=2,
-        fp16=dtype == torch.float16, bf16=dtype == torch.bfloat16,
-        gradient_checkpointing=True,
-        optim="paged_adamw_8bit" if use_4bit else "adamw_torch",
-        report_to="none", remove_unused_columns=False,
-        seed=int(training.get("seed", 42)),
-    )
+    batch_size = int(training.get("per_device_train_batch_size", 1))
+    grad_accum = int(training.get("gradient_accumulation_steps", 8))
+    epochs = float(training.get("num_train_epochs", 1))
+    warmup_ratio = float(training.get("warmup_ratio", 0.03))
+
+    # Transformers' newer development builds may expose warmup_steps but not
+    # warmup_ratio. Compute an equivalent step count when needed.
+    training_args_kwargs = {
+        "output_dir": str(output),
+        "learning_rate": float(training.get("learning_rate", 1e-4)),
+        "per_device_train_batch_size": batch_size,
+        "gradient_accumulation_steps": grad_accum,
+        "num_train_epochs": epochs,
+        "logging_steps": int(training.get("logging_steps", 5)),
+        "save_steps": int(training.get("save_steps", 100)),
+        "save_total_limit": 2,
+        "fp16": dtype == torch.float16,
+        "bf16": dtype == torch.bfloat16,
+        "gradient_checkpointing": True,
+        "optim": "paged_adamw_8bit" if use_4bit else "adamw_torch",
+        "report_to": "none",
+        "remove_unused_columns": False,
+        "seed": int(training.get("seed", 42)),
+    }
+    training_args_parameters = inspect.signature(TrainingArguments.__init__).parameters
+    if "warmup_ratio" in training_args_parameters:
+        training_args_kwargs["warmup_ratio"] = warmup_ratio
+    elif "warmup_steps" in training_args_parameters:
+        updates_per_epoch = max(
+            math.ceil(len(tokenized) / batch_size / grad_accum), 1
+        )
+        total_updates = max(math.ceil(updates_per_epoch * epochs), 1)
+        training_args_kwargs["warmup_steps"] = int(total_updates * warmup_ratio)
+
+    train_args = TrainingArguments(**training_args_kwargs)
     trainer = Trainer(
         model=model, args=train_args, train_dataset=tokenized,
         data_collator=DataCollatorForLanguageModeling(tokenizer=tokenizer, mlm=False),
