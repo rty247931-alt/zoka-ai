@@ -13,13 +13,16 @@
   <div class="app">
     <header class="topbar">
       <div class="brand"><div class="logo">M</div><div><strong>Mostafa AI</strong><small>مساعدك الذكي</small></div></div>
-      <button id="new-chat" class="new-chat" type="button">＋ محادثة جديدة</button>
+      <div class="top-actions">
+        <button id="settings-open" class="new-chat" type="button">⚙ ربط السيرفر</button>
+        <button id="new-chat" class="new-chat" type="button">＋ محادثة جديدة</button>
+      </div>
     </header>
     <main id="messages" class="messages" aria-live="polite">
       <section class="welcome" id="welcome">
         <div class="welcome-logo">M</div>
         <h1>أهلاً بك في Mostafa AI</h1>
-        <p>اسألني أي سؤال، وسأحاول مساعدتك.</p>
+        <p>مساعدك الذكي — اسأل سؤالك وسأحاول مساعدتك.</p>
         <div class="suggestions">
           <button type="button" data-prompt="اشرح لي الذكاء الاصطناعي بطريقة بسيطة">اشرح لي الذكاء الاصطناعي</button>
           <button type="button" data-prompt="ساعدني في كتابة خطة لمشروع صغير">ساعدني في مشروع</button>
@@ -30,10 +33,24 @@
     <form id="chat-form" class="composer">
       <textarea id="message" rows="1" maxlength="8000" placeholder="اكتب رسالتك هنا..." aria-label="رسالتك" required></textarea>
       <button id="send" type="submit" aria-label="إرسال">➤</button>
-      <div class="hint">واجهة تجريبية: يلزم ربطها بسيرفر النموذج قبل استقبال إجابات حقيقية.</div>
+      <div class="hint">تحتاج المحادثة إلى اتصال بسيرفر النموذج.</div>
     </form>
-    <div id="status" class="status">الواجهة جاهزة — النموذج غير متصل بعد</div>
+    <div id="status" class="status">جارٍ التحقق من اتصال النموذج…</div>
   </div>
+  <dialog id="settings-dialog" class="settings-dialog">
+    <form id="settings-form" method="dialog">
+      <h2>ربط Mostafa AI بالسيرفر</h2>
+      <p>ضع رابط السيرفر الذي سنجهزه لك. لا تضع أي كلمة مرور أو مفتاح سري هنا.</p>
+      <label for="api-url">رابط السيرفر</label>
+      <input id="api-url" type="url" inputmode="url" placeholder="https://example.trycloudflare.com" autocomplete="url">
+      <div class="dialog-actions">
+        <button id="settings-test" type="button">اختبار الاتصال</button>
+        <button id="settings-save" type="submit">حفظ</button>
+        <button id="settings-cancel" type="button" class="secondary">إلغاء</button>
+      </div>
+      <div id="settings-status" role="status"></div>
+    </form>
+  </dialog>
   <script src="./app.js"></script>
 </body>
 </html>
