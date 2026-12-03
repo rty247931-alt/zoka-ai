@@ -37,10 +37,10 @@ async def lifespan(app: FastAPI):
 app = FastAPI(title="Mostafa AI API", version="1.0.0")
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=os.getenv("CORS_ORIGINS", "http://localhost:8000").split(","),
+    allow_origins=[origin.strip() for origin in os.getenv("CORS_ORIGINS", "https://rty247931-alt.github.io,capacitor://localhost,http://localhost,https://localhost").split(",") if origin.strip()],
     allow_credentials=False,
-    allow_methods=["GET", "POST"],
-    allow_headers=["Content-Type"],
+    allow_methods=["GET", "POST", "OPTIONS"],
+    allow_headers=["Content-Type", "Authorization"],
 )
 
 class ChatRequest(BaseModel):
