@@ -1,0 +1,8 @@
+{
+  "appId": "ai.mostafa.assistant",
+  "appName": "Mostafa AI",
+  "webDir": "web",
+  "server": {
+    "androidScheme": "https"
+  }
+}
